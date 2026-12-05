@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111517514069160120",
+    "created_at": "2026-10-17T17:59:41.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:59:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111517518842261518"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111517518842261518",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111517514069160120",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "得到了心理輔導的名額，卻感覺自己是在佔用社會資源。\n聽著他們說什麼不想要社工進家輔導，但我根本不懂，你解決掉這一切，聽起來不好嗎？\n\n他嫌麻煩上了。\n\n我只想把握一切機會去讓自己的生命有出路。\n學著那些不知道哪裡看來的人，他們都活著，在應該的時間才死去，他們都這麼說。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111517514069160120",
+        "created_at": "2026-10-17T17:59:41.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111517518842261518"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111517518842261518",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111517514069160120",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "得到了心理輔導的名額，卻感覺自己是在佔用社會資源。\n聽著他們說什麼不想要社工進家輔導，但我根本不懂，你解決掉這一切，聽起來不好嗎？\n\n他嫌麻煩上了。\n\n我只想把握一切機會去讓自己的生命有出路。\n學著那些不知道哪裡看來的人，他們都活著，在應該的時間才死去，他們都這麼說。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111517514069160120",
+        "created_at": "2026-10-17T17:59:40.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:59:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111517514069160120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jiguang_lab/st…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/jiguang_lab/status/2111444311577628773",
+              "start": 117,
+              "url": "https://t.co/ChXKjPqebm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111517514069160120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111444311577628773",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是呀，在自己得了全校第三，感覺未來可以拼第一的時候，父母快樂的離婚了，興高采烈的吵了一架。\n後來想起，不知道怎麼的突然就發現自己努力了好久什麼都得不到。\n進了技校、當了別人口中難搞的傢伙，搞得自己好像有點偏執，身邊人也時不時嫌棄我。 https://t.co/ChXKjPqebm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111517518842261518",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39772,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3603
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

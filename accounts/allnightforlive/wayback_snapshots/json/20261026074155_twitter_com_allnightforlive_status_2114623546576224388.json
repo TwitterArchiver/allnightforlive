@@ -1,0 +1,169 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114623539722752340",
+    "created_at": "2026-10-26T07:41:55.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T08:41:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114623546576224388"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2114623546576224388",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114623542755254610",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你好。我在這裡。\n\n感覺沒過多久又要被拋棄了，我從來沒有真正要跟這個圈子完全捨棄一樣，「我不明白」，就是這樣的說著。\n但很久沒這麼聽過這個詞了，總感覺我沒有這麼問過，而是給自己一些既定的答案，或許臆想的答案，我只要能夠握住就好了。\n過去也是這樣，現在卻覺得好像不那麼重要了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114623539722752340",
+        "created_at": "2026-10-26T07:41:55.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:41:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114623546576224388"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114623546576224388",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114623542755254610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你好。我在這裡。\n\n感覺沒過多久又要被拋棄了，我從來沒有真正要跟這個圈子完全捨棄一樣，「我不明白」，就是這樣的說著。\n但很久沒這麼聽過這個詞了，總感覺我沒有這麼問過，而是給自己一些既定的答案，或許臆想的答案，我只要能夠握住就好了。\n過去也是這樣，現在卻覺得好像不那麼重要了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114623539722752340",
+        "created_at": "2026-10-26T07:41:55.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:41:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114623542755254610"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114623542755254610",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114623539722752340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我知道我在哪，於是戴上耳機，走著機械性的步伐。\n我正式的跟一切道別。\n周邊賣了，物品在考慮要丟了，可是我真的太過勤儉持家了吧？\n就好像要記錄下我現在多麽想殺死那個血親一樣而寫下東西或留下物品。我也想在某人出人頭地的一刻，給他送出那他會覺得莫名其妙且噁心，來自故人的禮物。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114623550153986332",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40073,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3667
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

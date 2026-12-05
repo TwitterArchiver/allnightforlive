@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120824874805735424"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "conversation_id": "2120824880111513634",
+    "created_at": "2026-11-12T10:23:49.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:23:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120824880111513634"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/u947t8UIak",
+          "end": 167,
+          "expanded_url": "https://x.com/allnightforlive/status/2120824880111513634/photo/1",
+          "media_key": "3_2120824874805735424",
+          "start": 144,
+          "url": "https://t.co/u947t8UIak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120824880111513634",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120824874805735424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不過其實，一直都這樣吧。\n\n經常性的有這樣的訊息，但幫助⋯逐漸變成了我在心裡自殘。\n\n我還是不夠展露自己嗎？可是那樣真的好嗎？\n\n你還是在懇求不要自殺嗎？我也在這麼做呀。對著那暗紅色的神像，我甚至不明白祈求的到底是惡魔還是聖潔。或許某一刻它裡面的東西早就改變了。但那又怎樣呢？我有救嗎。 https://t.co/u947t8UIak"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 408,
+        "media_key": "3_2120824874805735424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6u_K2bsAAQDTB.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120824874805735424"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "conversation_id": "2120824880111513634",
+        "created_at": "2026-11-12T10:23:49.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120824880111513634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u947t8UIak",
+              "end": 167,
+              "expanded_url": "https://x.com/allnightforlive/status/2120824880111513634/photo/1",
+              "media_key": "3_2120824874805735424",
+              "start": 144,
+              "url": "https://t.co/u947t8UIak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120824880111513634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120824874805735424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不過其實，一直都這樣吧。\n\n經常性的有這樣的訊息，但幫助⋯逐漸變成了我在心裡自殘。\n\n我還是不夠展露自己嗎？可是那樣真的好嗎？\n\n你還是在懇求不要自殺嗎？我也在這麼做呀。對著那暗紅色的神像，我甚至不明白祈求的到底是惡魔還是聖潔。或許某一刻它裡面的東西早就改變了。但那又怎樣呢？我有救嗎。 https://t.co/u947t8UIak"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2120824880111513634",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 148,
+          "like_count": 40833,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 3798
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

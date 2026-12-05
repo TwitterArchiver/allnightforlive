@@ -1,0 +1,169 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2115497578955727107",
+    "created_at": "2026-10-28T17:35:03.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T18:35:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115497585742082308"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115497585742082308",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115497581942071460",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "為什麼巧克力成了毒藥，為什麼刀傷變成你們的喜悅？\n\n說著什麼都做不了，於是拋棄了人生。\n你知道嗎？融入你們太麻煩了。\n我得學著揣摩著你們的思維和行動。\n可是你們得不到的我仍然得不到呀？\n\n我得到了幫助，得到了資源，他的表情像是我應該要得到幫助。\n\n你覺得呢？我像是侵佔了社會資源嗎。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115497578955727107",
+        "created_at": "2026-10-28T17:35:03.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115497585742082308"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115497585742082308",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115497581942071460",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "為什麼巧克力成了毒藥，為什麼刀傷變成你們的喜悅？\n\n說著什麼都做不了，於是拋棄了人生。\n你知道嗎？融入你們太麻煩了。\n我得學著揣摩著你們的思維和行動。\n可是你們得不到的我仍然得不到呀？\n\n我得到了幫助，得到了資源，他的表情像是我應該要得到幫助。\n\n你覺得呢？我像是侵佔了社會資源嗎。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115497578955727107",
+        "created_at": "2026-10-28T17:35:02.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:35:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115497581942071460"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115497581942071460",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115497578955727107",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要的不是告訴我為什麼。\n而是直接的治好我。\n你判定我有病並且敷衍我，給我開藥、叫我回家好好休息。\n\n我過得好啊，過得可太好了。\n\n好得無時無刻都有侵入型的想法想殺了我。\n\n我求求你？\n\n這裡好吵鬧。\n\n我求求你殺死我。\n\n即使一切都被美好化，即使你活下去變成了默認的事項。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2115497589466611816",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40377,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3709
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2119074874018980044",
+    "created_at": "2026-11-07T14:29:58.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T15:29:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119074886744519081"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119074886744519081",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119074880507580818",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我瘋掉了對吧？殺掉我呀。求求你了殺掉我。我什麼都做不到，什麼都做不好，我不是這麼想的，我不想褻瀆一切呀，可是什麼才是真的？我真的活著嗎？啊啊求求你了。殺了我吧。我求求你了⋯。為什麼什麼都做不到。\n\n我太多嘴了，對不起。我過得很好啊，說真的我根本就不難過，但我哭得好痛苦，哈哈、"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2119074874018980044",
+        "created_at": "2026-11-07T14:29:58.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:29:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119074886744519081"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119074886744519081",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119074880507580818",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我瘋掉了對吧？殺掉我呀。求求你了殺掉我。我什麼都做不到，什麼都做不好，我不是這麼想的，我不想褻瀆一切呀，可是什麼才是真的？我真的活著嗎？啊啊求求你了。殺了我吧。我求求你了⋯。為什麼什麼都做不到。\n\n我太多嘴了，對不起。我過得很好啊，說真的我根本就不難過，但我哭得好痛苦，哈哈、"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2119074874018980044",
+        "created_at": "2026-11-07T14:29:56.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:29:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119074880507580818"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119074880507580818",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119074877076598872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你要說什麼，你為什麼不說話了。你恨我，你怕我，你嫌棄我。我知道的我真的我真的知道，沒關係的，只要接受就好了，我會接受，我接受，對不起，對不起呀，為什麼我是這樣的人，為什麼會活著，為什麼要這樣消磨一切，為什麼要這麼說，我要一定是瘋了，我又瘋了，啊啊，全都是我的錯。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2119074890926129303",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 152,
+          "like_count": 40659,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3766
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

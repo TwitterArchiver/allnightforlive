@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2121194912289083782",
+    "created_at": "2026-11-13T10:54:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T11:54:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121194912289083782"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2082007825270886400",
+          "start": 3,
+          "username": "nsk_2856"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121194912289083782",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 193
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120904883067076865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @nsk_2856: もし死んだら\n「みんな悲しむよ」←死にたい本人には目も向けてくれないんだね\n\nもし死んだら\n「迷惑だよ」←今生きてるのでさえ迷惑って言われんのに？\n\n生きてれば\n「これからいいことあるかもしれない」←ないかもしれないじゃん\n\n自殺を否定するなら感情論…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2121194912289083782",
+        "created_at": "2026-11-13T10:54:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:54:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121194912289083782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2082007825270886400",
+              "start": 3,
+              "username": "nsk_2856"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121194912289083782",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 193
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120904883067076865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @nsk_2856: もし死んだら\n「みんな悲しむよ」←死にたい本人には目も向けてくれないんだね\n\nもし死んだら\n「迷惑だよ」←今生きてるのでさえ迷惑って言われんのに？\n\n生きてれば\n「これからいいことあるかもしれない」←ないかもしれないじゃん\n\n自殺を否定するなら感情論…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082007825270886400",
+        "conversation_id": "2120904883067076865",
+        "created_at": "2026-11-12T15:41:43.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120904883067076865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120904883067076865",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 94,
+          "impression_count": 59471,
+          "like_count": 1134,
+          "quote_count": 45,
+          "reply_count": 1,
+          "retweet_count": 193
+        },
+        "reply_settings": "following",
+        "text": "もし死んだら\n「みんな悲しむよ」←死にたい本人には目も向けてくれないんだね\n\nもし死んだら\n「迷惑だよ」←今生きてるのでさえ迷惑って言われんのに？\n\n生きてれば\n「これからいいことあるかもしれない」←ないかもしれないじゃん\n\n自殺を否定するなら感情論ではなく論理的に説明してください"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2121194912289083782",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 148,
+          "like_count": 40900,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 3810
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T07:38:42.000Z",
+        "description": "18・FtM・情緒不安定 / LINE× / エンカ× / サブ垢 @syo_2856 / 別垢 @xx__v8 / お別れはブロ解で",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 34,
+                "username": "syo_2856"
+              },
+              {
+                "end": 56,
+                "start": 49,
+                "username": "xx__v8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/nsk_2856",
+                "end": 23,
+                "expanded_url": "http://note.com/nsk_2856",
+                "start": 0,
+                "url": "https://t.co/4oDUYtozAz"
+              }
+            ]
+          }
+        },
+        "id": "2082007825270886400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121148625707573445",
+        "name": "成瀬",
+        "pinned_tweet_id": "2105643935720968569",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082007825270886400/1785226224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109097233656459264/vKi7mCE6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 486,
+          "following_count": 432,
+          "like_count": 15013,
+          "listed_count": 5,
+          "media_count": 9,
+          "tweet_count": 3883
+        },
+        "url": "https://t.co/4oDUYtozAz",
+        "username": "nsk_2856",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

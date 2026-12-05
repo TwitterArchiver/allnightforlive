@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111406311510544418",
+    "created_at": "2026-10-17T10:37:47.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:37:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111406311510544418"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111406311510544418",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "朋友自己選的，能夠和他們談論我愛玩的遊戲，能夠理解我好不容易找到的推角，能夠知道我那堆陰暗的東西就算恨我也不會推開我。\n\n我覺得這樣很好。或許。\n\n我終於沒有這麼難受想哭了⋯是吧。我的人生好像應該要這麼充實著，卻會在某一刻覺得自己好像應該全部都無法感受到。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111406311510544418",
+        "created_at": "2026-10-17T10:37:47.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:37:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111406311510544418"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111406311510544418",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "朋友自己選的，能夠和他們談論我愛玩的遊戲，能夠理解我好不容易找到的推角，能夠知道我那堆陰暗的東西就算恨我也不會推開我。\n\n我覺得這樣很好。或許。\n\n我終於沒有這麼難受想哭了⋯是吧。我的人生好像應該要這麼充實著，卻會在某一刻覺得自己好像應該全部都無法感受到。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111406315822264390",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39765,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3596
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

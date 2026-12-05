@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2107154665125339265",
+    "created_at": "2026-10-05T17:03:15.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T18:03:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107154665125339265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2094562446279426048",
+          "start": 3,
+          "username": "roTlqToRl0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107154665125339265",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3988
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106769211192472015",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @roTlqToRl0: 나한테 내 미래가 달렸다는 게 너무 싫고 안 믿기고 무서워"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107154665125339265",
+        "created_at": "2026-10-05T17:03:15.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107154665125339265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2094562446279426048",
+              "start": 3,
+              "username": "roTlqToRl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107154665125339265",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3988
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106769211192472015",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @roTlqToRl0: 나한테 내 미래가 달렸다는 게 너무 싫고 안 믿기고 무서워"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094562446279426048",
+        "conversation_id": "2106769211192472015",
+        "created_at": "2026-10-04T15:31:36.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T16:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106769211192472015"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106769211192472015",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 351,
+          "impression_count": 237836,
+          "like_count": 14154,
+          "quote_count": 358,
+          "reply_count": 9,
+          "retweet_count": 3988
+        },
+        "reply_settings": "everyone",
+        "text": "나한테 내 미래가 달렸다는 게 너무 싫고 안 믿기고 무서워"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2107154665125339265",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 150,
+          "like_count": 38872,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 3483
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T23:09:46.000Z",
+        "description": "현실도피",
+        "id": "2094562446279426048",
+        "is_identity_verified": false,
+        "location": "개씹쌔끼",
+        "most_recent_tweet_id": "2107082990321074446",
+        "name": "개씹쌔끼",
+        "pinned_tweet_id": "2101695910673777125",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 7,
+          "like_count": 1535,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 227
+        },
+        "url": "",
+        "username": "roTlqToRl0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

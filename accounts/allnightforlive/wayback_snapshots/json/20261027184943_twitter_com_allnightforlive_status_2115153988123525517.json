@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2115153985393049878",
+    "created_at": "2026-10-27T18:49:43.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T19:49:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115153988123525517"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115153988123525517",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115153985393049878",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "到底要怎麼才能夠看清他們。為什麼要拋棄自己？我那淚盈盈的瞳孔卻無法看見你，你一味的慌亂著。我要看這個情節多久⋯。\n\n我有擁抱了。但我也甚至需要再更抽離一些。\n\n⋯需要擁抱。\n\n可是依戀性的意識會產生就會⋯，我討厭。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115153985393049878",
+        "created_at": "2026-10-27T18:49:43.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:49:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115153988123525517"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115153988123525517",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115153985393049878",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到底要怎麼才能夠看清他們。為什麼要拋棄自己？我那淚盈盈的瞳孔卻無法看見你，你一味的慌亂著。我要看這個情節多久⋯。\n\n我有擁抱了。但我也甚至需要再更抽離一些。\n\n⋯需要擁抱。\n\n可是依戀性的意識會產生就會⋯，我討厭。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115153985393049878",
+        "created_at": "2026-10-27T18:49:42.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:49:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115153985393049878"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115153985393049878",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "結束我的痛苦，或讓我的能力足夠殺死痛苦的源頭。\n\n掐著自己脖子，鼻子不間斷的搔癢，無法抬頭看人，對視會開始偏執，你到底想做什麼？\n\n他們裝得太差勁了。我看著他們都會懷疑，是否他們明天就會死去？\n\n⋯時間過得好慢。突然開始難過了⋯。\n\n好想要被他們愛著啊？或許那樣就更接近他們了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2115153988123525517",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40326,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3700
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

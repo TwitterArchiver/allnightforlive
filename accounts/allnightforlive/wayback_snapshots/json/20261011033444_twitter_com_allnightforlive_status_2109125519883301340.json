@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2109125519883301340",
+    "created_at": "2026-10-11T03:34:44.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T04:34:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109125519883301340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1325338097257598976",
+          "start": 3,
+          "username": "sasa_ki____"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109125519883301340",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1196
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108527927134724199",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sasa_ki____: 最近うつ病すぎて毎日死にたいんだけど、ボーッとタイムラインを眺めていたら世界中の人々が同じことを言っていてこの惑星はダメだと思った"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2109125519883301340",
+        "created_at": "2026-10-11T03:34:44.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:34:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109125519883301340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1325338097257598976",
+              "start": 3,
+              "username": "sasa_ki____"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109125519883301340",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1196
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108527927134724199",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sasa_ki____: 最近うつ病すぎて毎日死にたいんだけど、ボーッとタイムラインを眺めていたら世界中の人々が同じことを言っていてこの惑星はダメだと思った"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1325338097257598976",
+        "conversation_id": "2108527927134724199",
+        "created_at": "2026-10-09T12:00:07.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108527927134724199"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108527927134724199",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 748,
+          "impression_count": 1384784,
+          "like_count": 22083,
+          "quote_count": 112,
+          "reply_count": 42,
+          "retweet_count": 1196
+        },
+        "reply_settings": "everyone",
+        "text": "最近うつ病すぎて毎日死にたいんだけど、ボーッとタイムラインを眺めていたら世界中の人々が同じことを言っていてこの惑星はダメだと思った"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2109125519883301340",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 151,
+          "like_count": 39356,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 3542
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-08T07:24:21.000Z",
+        "description": "佐々木です！ 多忙で10月末まで連絡滞ります｜イラスト・音楽・ウェブ技術が好きです ご依頼・案件・ご連絡等は( sasakichan.dev@gmail.com )へ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@sasa_ki____",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@sasa_ki____",
+                "start": 0,
+                "url": "https://t.co/rsTBQj1122"
+              }
+            ]
+          }
+        },
+        "id": "1325338097257598976",
+        "is_identity_verified": false,
+        "location": "Twitter(自称:X)",
+        "most_recent_tweet_id": "2108840887212233098",
+        "name": "佐々木",
+        "pinned_tweet_id": "2100813873712648435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1325338097257598976/1775252455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040182738498842624/fn3-f9AY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23957,
+          "following_count": 546,
+          "like_count": 66816,
+          "listed_count": 215,
+          "media_count": 372,
+          "tweet_count": 15835
+        },
+        "url": "https://t.co/rsTBQj1122",
+        "username": "sasa_ki____",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

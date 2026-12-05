@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2107581723655757838",
+    "created_at": "2026-10-06T21:20:15.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T22:20:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107581726830805183"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107581726830805183",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107581723655757838",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "或許也能有一些傷口，但不用去遮掩。\n\n或許我們都染上了病，但壽命卻蒼白得好似窗外呼嘯過的一縷風，永遠都不用在意帶走的是哪片葉。\n\n如果吧。依偎的是被子，或許能夠略顯沉重些。\n就跟在父母的老家一樣，一條帶著紅花綠葉，或許不那麼樸素，卻能夠裹住這寒天裡為數不多的溫熱。\n\n好想、一直在這裡。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107581723655757838",
+        "created_at": "2026-10-06T21:20:15.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T22:20:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107581726830805183"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107581726830805183",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107581723655757838",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "或許也能有一些傷口，但不用去遮掩。\n\n或許我們都染上了病，但壽命卻蒼白得好似窗外呼嘯過的一縷風，永遠都不用在意帶走的是哪片葉。\n\n如果吧。依偎的是被子，或許能夠略顯沉重些。\n就跟在父母的老家一樣，一條帶著紅花綠葉，或許不那麼樸素，卻能夠裹住這寒天裡為數不多的溫熱。\n\n好想、一直在這裡。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107581723655757838",
+        "created_at": "2026-10-06T21:20:14.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T22:20:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107581723655757838"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107581723655757838",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我嚮往的⋯窗外不需要太過明媚、甚至窗框會滲出外面透進來的涼氣，窗簾半蒙著即將到來的吵鬧——或許一場雨也不錯，總之請不要說話。\n\n或許沒來得及脫下那樣的衣著也能沉穩地睡去，或許耳畔有人剛從晨光裡甦醒，但不用、不需要也沒關係。\n\n或許是一個短暫的假期，或許呼吸可以緩慢。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2107581729611591879",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 150,
+          "like_count": 39020,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 3498
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

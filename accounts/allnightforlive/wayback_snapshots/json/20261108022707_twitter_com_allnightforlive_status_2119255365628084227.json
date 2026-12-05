@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2119255365628084227",
+    "created_at": "2026-11-08T02:27:07.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T03:27:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119255365628084227"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119255365628084227",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不過說真的，如果我自殺的話，你可以做什麼呢？\n又想到這樣的生命問題了。\n\n可是我真的很在乎你喔。雖然我不能肯定，雖然我可能比你更不堅定，或許我又要有遺憾了。或許我依然會感到愧疚。\n\n好奇怪啊，這樣的感覺為什麼被我排除在外了？喜歡嗎？愛嗎？我好像一旦接受了就會很痛。我只能繼續祈禱了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2119255365628084227",
+        "created_at": "2026-11-08T02:27:07.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T03:27:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119255365628084227"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119255365628084227",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不過說真的，如果我自殺的話，你可以做什麼呢？\n又想到這樣的生命問題了。\n\n可是我真的很在乎你喔。雖然我不能肯定，雖然我可能比你更不堅定，或許我又要有遺憾了。或許我依然會感到愧疚。\n\n好奇怪啊，這樣的感覺為什麼被我排除在外了？喜歡嗎？愛嗎？我好像一旦接受了就會很痛。我只能繼續祈禱了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2119255365628084227",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 150,
+          "like_count": 40656,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3769
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

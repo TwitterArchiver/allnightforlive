@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2112532855985471970",
+    "created_at": "2026-10-20T13:14:16.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:14:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112532855985471970"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1881251922289803265",
+          "start": 3,
+          "username": "IQgatakaidatyou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112532855985471970",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1930
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112163541969166383",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IQgatakaidatyou: 残念ながら絵描きにまともな人はいません\n変態にドM、厨二病、狂人と様々で個性的な方々しかいません\n美男美女が爽やかに描いているという妄想はやめましょう"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2112532855985471970",
+        "created_at": "2026-10-20T13:14:16.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112532855985471970"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1881251922289803265",
+              "start": 3,
+              "username": "IQgatakaidatyou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112532855985471970",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1930
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112163541969166383",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IQgatakaidatyou: 残念ながら絵描きにまともな人はいません\n変態にドM、厨二病、狂人と様々で個性的な方々しかいません\n美男美女が爽やかに描いているという妄想はやめましょう"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881251922289803265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2112163541969166383",
+        "created_at": "2026-10-19T12:46:45.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:46:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112163541969166383"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112163541969166383",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 762,
+          "impression_count": 203407,
+          "like_count": 10669,
+          "quote_count": 386,
+          "reply_count": 67,
+          "retweet_count": 1930
+        },
+        "reply_settings": "everyone",
+        "text": "残念ながら絵描きにまともな人はいません\n変態にドM、厨二病、狂人と様々で個性的な方々しかいません\n美男美女が爽やかに描いているという妄想はやめましょう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112532855985471970",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 151,
+          "like_count": 39918,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3628
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-20T08:07:02.000Z",
+        "description": "アイコンは風和宮さんに描いてもらいました✨️/推し:クロコ・風和宮・和三・ほむら /絵垢@kenininonini /\nhttps://t.co/zRHZ3GvkEv ←pixiv・インスタ・マシュマロ/気軽に絡んでね/白髪と天使、甘味が大好物です",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 44,
+                "username": "kenininonini"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/kenini/",
+                "end": 83,
+                "expanded_url": "https://lit.link/kenini/",
+                "start": 60,
+                "url": "https://t.co/zRHZ3GvkEv"
+              }
+            ]
+          }
+        },
+        "id": "1881251922289803265",
+        "is_identity_verified": false,
+        "location": "無断利用❌AI学習❌ マルクト、ミカも好きだよ",
+        "most_recent_tweet_id": "2112510058194202815",
+        "name": "ケニニ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881251922289803265/1782300026",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952850056853504001/Wj9tD05S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 499,
+          "like_count": 39772,
+          "listed_count": 2,
+          "media_count": 475,
+          "tweet_count": 10885
+        },
+        "url": "",
+        "username": "IQgatakaidatyou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

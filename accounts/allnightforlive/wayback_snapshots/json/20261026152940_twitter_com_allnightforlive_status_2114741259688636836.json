@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114594034526371841"
+      ],
+      "media_source_tweet_id": [
+        "2114594052675076111"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114741259688636836",
+    "created_at": "2026-10-26T15:29:40.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:29:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114741259688636836"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2063266311254552576",
+          "start": 3,
+          "username": "17nuun"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J9iYucH01e",
+          "end": 58,
+          "expanded_url": "https://x.com/17nuun/status/2114594052675076111/photo/1",
+          "media_key": "3_2114594034526371841",
+          "start": 35,
+          "url": "https://t.co/J9iYucH01e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114741259688636836",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114594034526371841"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114594052675076111",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @17nuun: 曾经的17是10分\n现在的17应该在5分了呢 https://t.co/J9iYucH01e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1331,
+        "media_key": "3_2114594034526371841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViMEiAawAEttwW.jpg",
+        "width": 1255
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114594034526371841"
+          ],
+          "media_source_tweet_id": [
+            "2114594052675076111"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114741259688636836",
+        "created_at": "2026-10-26T15:29:40.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:29:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114741259688636836"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2063266311254552576",
+              "start": 3,
+              "username": "17nuun"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J9iYucH01e",
+              "end": 58,
+              "expanded_url": "https://x.com/17nuun/status/2114594052675076111/photo/1",
+              "media_key": "3_2114594034526371841",
+              "start": 35,
+              "url": "https://t.co/J9iYucH01e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114741259688636836",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114594034526371841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114594052675076111",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @17nuun: 曾经的17是10分\n现在的17应该在5分了呢 https://t.co/J9iYucH01e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114594034526371841"
+          ]
+        },
+        "author_id": "2063266311254552576",
+        "conversation_id": "2114594052675076111",
+        "created_at": "2026-10-26T05:44:44.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114594052675076111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J9iYucH01e",
+              "end": 46,
+              "expanded_url": "https://x.com/17nuun/status/2114594052675076111/photo/1",
+              "media_key": "3_2114594034526371841",
+              "start": 23,
+              "url": "https://t.co/J9iYucH01e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114594052675076111",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114594034526371841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 22997,
+          "like_count": 281,
+          "quote_count": 4,
+          "reply_count": 18,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "曾经的17是10分\n现在的17应该在5分了呢 https://t.co/J9iYucH01e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114741259688636836",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40216,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3682
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T14:27:34.000Z",
+        "description": "依然爱着大家/需要倾诉,水母永远都在\n剩余存活日期？？？天\nmtf/ 年龄?? / 双相 /BPD/ INFP / 💊od/♡永远爱着你/小号@danshuishuimu\n永远的爱人@dnshu135734\n频道链接https://t.co/vAwYIwo3nv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 71,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 103,
+                "start": 91,
+                "username": "dnshu135734"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/dnshu135734Aur…",
+                "end": 131,
+                "expanded_url": "https://t.me/dnshu135734Aureliax17",
+                "start": 108,
+                "url": "https://t.co/vAwYIwo3nv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dnshuiarueliax…",
+                "end": 23,
+                "expanded_url": "http://t.me/dnshuiarueliax17",
+                "start": 0,
+                "url": "https://t.co/WDIrUwiXtj"
+              }
+            ]
+          }
+        },
+        "id": "2063266311254552576",
+        "is_identity_verified": false,
+        "location": "正在拥抱你",
+        "most_recent_tweet_id": "2114734385203397060",
+        "name": "海月水母x17",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063266311254552576/1782389209",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070116349503053824/Kkv2q4Vf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2888,
+          "following_count": 312,
+          "like_count": 2641,
+          "listed_count": 2,
+          "media_count": 251,
+          "tweet_count": 1902
+        },
+        "url": "https://t.co/WDIrUwiXtj",
+        "username": "17nuun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

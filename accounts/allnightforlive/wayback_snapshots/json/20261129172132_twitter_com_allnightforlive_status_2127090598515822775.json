@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2127090598515822775",
+    "created_at": "2026-11-29T17:21:32.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:21:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127090598515822775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2078947944833925120",
+          "start": 3,
+          "username": "SaltSugar120"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127090598515822775",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 326
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126848243669831891",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SaltSugar120: 彼氏がリスカ痕撫でてキスしてくれたの\nほんまに満たされた\nやっと触れれる撫でれたって言ってくれたの愛すぎてしんどい\nこんな彼氏理想すぎませんか❓❓❓❓❓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2127090598515822775",
+        "created_at": "2026-11-29T17:21:32.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:21:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127090598515822775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2078947944833925120",
+              "start": 3,
+              "username": "SaltSugar120"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127090598515822775",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 326
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126848243669831891",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SaltSugar120: 彼氏がリスカ痕撫でてキスしてくれたの\nほんまに満たされた\nやっと触れれる撫でれたって言ってくれたの愛すぎてしんどい\nこんな彼氏理想すぎませんか❓❓❓❓❓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078947944833925120",
+        "conversation_id": "2126848243669831891",
+        "created_at": "2026-11-29T01:18:30.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126848243669831891"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126848243669831891",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 352,
+          "impression_count": 131686,
+          "like_count": 3773,
+          "quote_count": 307,
+          "reply_count": 21,
+          "retweet_count": 326
+        },
+        "reply_settings": "everyone",
+        "text": "彼氏がリスカ痕撫でてキスしてくれたの\nほんまに満たされた\nやっと触れれる撫でれたって言ってくれたの愛すぎてしんどい\nこんな彼氏理想すぎませんか❓❓❓❓❓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2127090598515822775",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41349,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3893
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T21:01:49.000Z",
+        "description": "ペルソナゼル伝が好きです\n彼氏くん▶︎@_hect_44\nきゅーとな251▷▶︎▷@utu_tyan0118\n鍵垢▶︎@Soldout120 \nGame account▶︎@Nyaula_game100",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 19,
+                "username": "_hect_44"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "utu_tyan0118"
+              },
+              {
+                "end": 70,
+                "start": 59,
+                "username": "Soldout120"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "Nyaula_game100"
+              }
+            ]
+          }
+        },
+        "id": "2078947944833925120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127080827670679771",
+        "name": "Nyaula",
+        "pinned_tweet_id": "2114989286835786033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078947944833925120/1793087516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118115426223951873/XkJA-TAD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 61,
+          "like_count": 4441,
+          "listed_count": 3,
+          "media_count": 106,
+          "tweet_count": 1588
+        },
+        "url": "",
+        "username": "SaltSugar120",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

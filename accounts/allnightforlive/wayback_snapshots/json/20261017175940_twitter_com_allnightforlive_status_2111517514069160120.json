@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111517514069160120",
+    "created_at": "2026-10-17T17:59:40.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:59:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111517514069160120"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jiguang_lab/st…",
+          "end": 140,
+          "expanded_url": "https://twitter.com/jiguang_lab/status/2111444311577628773",
+          "start": 117,
+          "url": "https://t.co/ChXKjPqebm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111517514069160120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111444311577628773",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是呀，在自己得了全校第三，感覺未來可以拼第一的時候，父母快樂的離婚了，興高采烈的吵了一架。\n後來想起，不知道怎麼的突然就發現自己努力了好久什麼都得不到。\n進了技校、當了別人口中難搞的傢伙，搞得自己好像有點偏執，身邊人也時不時嫌棄我。 https://t.co/ChXKjPqebm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111517514069160120",
+        "created_at": "2026-10-17T17:59:40.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:59:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111517514069160120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jiguang_lab/st…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/jiguang_lab/status/2111444311577628773",
+              "start": 117,
+              "url": "https://t.co/ChXKjPqebm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111517514069160120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111444311577628773",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是呀，在自己得了全校第三，感覺未來可以拼第一的時候，父母快樂的離婚了，興高采烈的吵了一架。\n後來想起，不知道怎麼的突然就發現自己努力了好久什麼都得不到。\n進了技校、當了別人口中難搞的傢伙，搞得自己好像有點偏執，身邊人也時不時嫌棄我。 https://t.co/ChXKjPqebm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081009888818278400",
+        "conversation_id": "2111444311577628773",
+        "created_at": "2026-10-17T13:08:47.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:08:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111444311577628773"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111444311577628773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 22571,
+          "like_count": 1196,
+          "quote_count": 31,
+          "reply_count": 44,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "抖音上有个博主说的特别正确，一些因为心理疾病而耽误学业或者是荒废一些自己曾经擅长的东西的人是非常痛苦的。我顶着这个焦虑症勉勉强强的读完高中和本科可能还有研究生的时候，有时候想起来初中时候拿的年级第一，那个时候真的以为自己前途会特别光明。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111517518842261518",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39772,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3603
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T13:33:25.000Z",
+        "description": "天黑不怕，我们有化学极乐\n\n神农尝百草是为了追求极乐！ \n\n“这个世界存在着许多超出我们想象的存在”\n\n“去经历去学习成长自己也必须大胆前进”\n\nとあるメンヘラの戯言。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/TdRUp527hL"
+              }
+            ]
+          }
+        },
+        "id": "2081009888818278400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111453221617332545",
+        "name": "极光实验室🍥",
+        "pinned_tweet_id": "2102719457932247348",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081009888818278400/1790812111",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105607558669250560/873kngKt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4047,
+          "following_count": 3551,
+          "like_count": 2006,
+          "listed_count": 4,
+          "media_count": 140,
+          "tweet_count": 1816
+        },
+        "url": "https://t.co/TdRUp527hL",
+        "username": "JiGuang_Lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

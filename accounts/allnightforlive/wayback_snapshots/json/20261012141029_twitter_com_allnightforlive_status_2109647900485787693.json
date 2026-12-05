@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2109647900485787693",
+    "created_at": "2026-10-12T14:10:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T15:10:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109647900485787693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1895011951",
+          "start": 3,
+          "username": "Stopworkplacebu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109647900485787693",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 841
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109377822720737742",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Stopworkplacebu: PTSD: something terrible happened to you.\n\nComplex PTSD: something terrible WAS your entire environment, and you had n…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2109647900485787693",
+        "created_at": "2026-10-12T14:10:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109647900485787693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1895011951",
+              "start": 3,
+              "username": "Stopworkplacebu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109647900485787693",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 841
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109377822720737742",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Stopworkplacebu: PTSD: something terrible happened to you.\n\nComplex PTSD: something terrible WAS your entire environment, and you had n…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1895011951",
+        "conversation_id": "2109377822720737742",
+        "created_at": "2026-10-11T20:17:17.000Z",
+        "display_text_range": [
+          0,
+          173
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T21:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109377822720737742"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109377822720737742",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 803,
+          "impression_count": 67816,
+          "like_count": 5399,
+          "quote_count": 73,
+          "reply_count": 31,
+          "retweet_count": 841
+        },
+        "reply_settings": "everyone",
+        "text": "PTSD: something terrible happened to you.\n\nComplex PTSD: something terrible WAS your entire environment, and you had no choice but to keep living in it. There was no escape."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2109647900485787693",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39552,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 3564
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-22T20:22:42.000Z",
+        "description": "Free Workplace Well-being Course Workbooks:\nhttps://t.co/C3jIwx6hdY\n\nBlog: https://t.co/OeUvz6mvQa",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "workplacementalhealthresources.com/shop-all",
+                "end": 67,
+                "expanded_url": "https://workplacementalhealthresources.com/shop-all",
+                "start": 44,
+                "url": "https://t.co/C3jIwx6hdY"
+              },
+              {
+                "display_url": "workplacementalhealthresources.com/blog/",
+                "end": 98,
+                "expanded_url": "https://workplacementalhealthresources.com/blog/",
+                "start": 75,
+                "url": "https://t.co/OeUvz6mvQa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "workplacementalhealthresources.com/resources/",
+                "end": 23,
+                "expanded_url": "https://workplacementalhealthresources.com/resources/",
+                "start": 0,
+                "url": "https://t.co/sjEvv7PiHB"
+              }
+            ]
+          }
+        },
+        "id": "1895011951",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2109616848073302334",
+        "name": "Workplace Mental Health Resources",
+        "pinned_tweet_id": "1999235794410631369",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895011951/1766258859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956368140423589891/PiGtJZZ__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80790,
+          "following_count": 23127,
+          "like_count": 149457,
+          "listed_count": 211,
+          "media_count": 16292,
+          "tweet_count": 93866
+        },
+        "url": "https://t.co/sjEvv7PiHB",
+        "username": "Stopworkplacebu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

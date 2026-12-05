@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114637298885386254",
+    "created_at": "2026-10-26T08:36:34.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:36:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114637298885386254"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "404334116",
+          "start": 3,
+          "username": "fxzkshvt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114637298885386254",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10859
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114059174808080545",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fxzkshvt: dying on ur bday would be so cunt on a tombstone"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114637298885386254",
+        "created_at": "2026-10-26T08:36:34.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:36:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114637298885386254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "404334116",
+              "start": 3,
+              "username": "fxzkshvt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114637298885386254",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10859
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114059174808080545",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fxzkshvt: dying on ur bday would be so cunt on a tombstone"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "404334116",
+        "conversation_id": "2114059174808080545",
+        "created_at": "2026-10-24T18:19:19.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114059174808080545"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114059174808080545",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1961,
+          "impression_count": 890026,
+          "like_count": 97464,
+          "quote_count": 848,
+          "reply_count": 147,
+          "retweet_count": 10859
+        },
+        "reply_settings": "everyone",
+        "text": "dying on ur bday would be so cunt on a tombstone"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114637298885386254",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40144,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3675
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-03T19:36:09.000Z",
+        "description": "🏳️‍🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/x_5am_x?stkn=O…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/x_5am_x?stkn=OTFqNDFiYzQxa2Fh&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/ikPzv1JlMY"
+              }
+            ]
+          }
+        },
+        "id": "404334116",
+        "is_identity_verified": false,
+        "location": "Canada",
+        "most_recent_tweet_id": "2114574666144821551",
+        "name": "5am",
+        "pinned_tweet_id": "1891486841028628857",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/404334116/1710887673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084406688224841728/yBiHT4d6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3480,
+          "following_count": 514,
+          "like_count": 36361,
+          "listed_count": 8,
+          "media_count": 552,
+          "tweet_count": 44033
+        },
+        "url": "https://t.co/ikPzv1JlMY",
+        "username": "fxzkshvt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

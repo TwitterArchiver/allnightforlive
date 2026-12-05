@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2107150423434187258",
+    "created_at": "2026-10-05T16:46:24.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T17:46:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107150423434187258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2015438427525898240",
+          "start": 3,
+          "username": "ogsw66_2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107150423434187258",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2728
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106741745841295654",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ogsw66_2: 大人×未成年の場合\n「セックスは大人になってからしようね」と言いながらもちゃっかり受けの乳首開発はしまくる、そんな誠実の皮を被った悪魔のような攻めが好きです"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107150423434187258",
+        "created_at": "2026-10-05T16:46:24.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T17:46:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107150423434187258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2015438427525898240",
+              "start": 3,
+              "username": "ogsw66_2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107150423434187258",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2728
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106741745841295654",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ogsw66_2: 大人×未成年の場合\n「セックスは大人になってからしようね」と言いながらもちゃっかり受けの乳首開発はしまくる、そんな誠実の皮を被った悪魔のような攻めが好きです"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015438427525898240",
+        "conversation_id": "2106741745841295654",
+        "created_at": "2026-10-04T13:42:28.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T14:42:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106741745841295654"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106741745841295654",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5717,
+          "impression_count": 1422189,
+          "like_count": 42377,
+          "quote_count": 974,
+          "reply_count": 10,
+          "retweet_count": 2728
+        },
+        "reply_settings": "everyone",
+        "text": "大人×未成年の場合\n「セックスは大人になってからしようね」と言いながらもちゃっかり受けの乳首開発はしまくる、そんな誠実の皮を被った悪魔のような攻めが好きです"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2107150423434187258",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 150,
+          "like_count": 38807,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 3477
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-25T14:56:08.000Z",
+        "description": "メインアカを消し、サブだけが残りました。字と絵を描くリーマン好き。創作以外の趣味の話もします\nマシュマロ→ https://t.co/itiMLyVDNM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/qxog8btgyokp4c6",
+                "end": 77,
+                "expanded_url": "https://marshmallow-qa.com/qxog8btgyokp4c6",
+                "start": 54,
+                "url": "https://t.co/itiMLyVDNM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/43498236",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/43498236",
+                "start": 0,
+                "url": "https://t.co/BDSCYotGpB"
+              }
+            ]
+          }
+        },
+        "id": "2015438427525898240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107081706469822591",
+        "name": "オガサワ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030315864747364353/poVa3NuZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 0,
+          "like_count": 223,
+          "listed_count": 3,
+          "media_count": 42,
+          "tweet_count": 201
+        },
+        "url": "https://t.co/BDSCYotGpB",
+        "username": "ogsw66_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

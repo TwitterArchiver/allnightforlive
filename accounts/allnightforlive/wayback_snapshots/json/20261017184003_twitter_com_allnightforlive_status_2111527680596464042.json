@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111527680596464042",
+    "created_at": "2026-10-17T18:40:03.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T19:40:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111527680596464042"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111527680596464042",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "發起一場超過上千人的自殺呢⋯好久沒看到這種邀請函了。就算只是幾十人這麼做，他們真的會在乎嗎？為什麼都是權貴在鎮壓著資訊，說著言論自由，可是不想聽見的全都聽不見了呀？你們真的在乎嗎？直到那孩子臨死前的哭聲尖銳刺耳，你才想起團購耳塞。那孩子死了，你想起過那孩子嗎？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111527680596464042",
+        "created_at": "2026-10-17T18:40:03.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:40:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111527680596464042"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111527680596464042",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "發起一場超過上千人的自殺呢⋯好久沒看到這種邀請函了。就算只是幾十人這麼做，他們真的會在乎嗎？為什麼都是權貴在鎮壓著資訊，說著言論自由，可是不想聽見的全都聽不見了呀？你們真的在乎嗎？直到那孩子臨死前的哭聲尖銳刺耳，你才想起團購耳塞。那孩子死了，你想起過那孩子嗎？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111527680596464042",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39786,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3609
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

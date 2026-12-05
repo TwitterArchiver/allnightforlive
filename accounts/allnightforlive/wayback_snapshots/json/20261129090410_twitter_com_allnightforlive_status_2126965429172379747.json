@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2126965429172379747",
+    "created_at": "2026-11-29T09:04:10.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:04:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126965429172379747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126965429172379747",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 163
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126828074050404478",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oyama_Journal: 健全人对精神病患者最恶心的一句话：你得多做点运动"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2126965429172379747",
+        "created_at": "2026-11-29T09:04:10.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:04:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126965429172379747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126965429172379747",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 163
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126828074050404478",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oyama_Journal: 健全人对精神病患者最恶心的一句话：你得多做点运动"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2126828074050404478",
+        "created_at": "2026-11-28T23:58:22.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126828074050404478"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126828074050404478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 18878,
+          "like_count": 993,
+          "quote_count": 21,
+          "reply_count": 40,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "健全人对精神病患者最恶心的一句话：你得多做点运动"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2126965429172379747",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41328,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3885
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚 以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。\nTelegram交流群\nhttps://t.co/TqCYNUO62Q\nDiscord交流群\nhttps://t.co/EDqcpGOHZK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 95,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 72,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 130,
+                "expanded_url": "https://discord.gg/XmNt8AXCEb",
+                "start": 107,
+                "url": "https://t.co/EDqcpGOHZK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/dCeYt5qh4w"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2126964258995118450",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795835309",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126885720380067840/sl6tiojT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4936,
+          "following_count": 7430,
+          "like_count": 1394,
+          "listed_count": 7,
+          "media_count": 52,
+          "tweet_count": 1428
+        },
+        "url": "https://t.co/dCeYt5qh4w",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

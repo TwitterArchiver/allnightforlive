@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2112518368356077920",
+    "created_at": "2026-10-20T12:16:42.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:16:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112518368356077920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1614490846409424896",
+          "start": 3,
+          "username": "y3_nyanko4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112518368356077920",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 213
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112301217515020685",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @y3_nyanko4: うつ病で1番辛かったこと\n\n脳機能の低下。\n・人の話が理解できない\n・人の話した事が頭に入らない\n\n・文書が読めなくなる\n・文章の内容が分からない\n\n・とにかく集中できない\n・動きたいと思っていても、全く体が言う事聞いてくれない\n\n・要は風呂入れ…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2112518368356077920",
+        "created_at": "2026-10-20T12:16:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:16:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112518368356077920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1614490846409424896",
+              "start": 3,
+              "username": "y3_nyanko4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112518368356077920",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 213
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112301217515020685",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @y3_nyanko4: うつ病で1番辛かったこと\n\n脳機能の低下。\n・人の話が理解できない\n・人の話した事が頭に入らない\n\n・文書が読めなくなる\n・文章の内容が分からない\n\n・とにかく集中できない\n・動きたいと思っていても、全く体が言う事聞いてくれない\n\n・要は風呂入れ…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1614490846409424896",
+        "conversation_id": "2112301217515020685",
+        "created_at": "2026-10-19T21:53:49.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T22:53:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112301217515020685"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112301217515020685",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 189,
+          "impression_count": 68573,
+          "like_count": 1598,
+          "quote_count": 49,
+          "reply_count": 4,
+          "retweet_count": 213
+        },
+        "reply_settings": "everyone",
+        "text": "うつ病で1番辛かったこと\n\n脳機能の低下。\n・人の話が理解できない\n・人の話した事が頭に入らない\n\n・文書が読めなくなる\n・文章の内容が分からない\n\n・とにかく集中できない\n・動きたいと思っていても、全く体が言う事聞いてくれない\n\n・要は風呂入れないwww"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112518368356077920",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 151,
+          "like_count": 39843,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3623
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-15T05:13:28.000Z",
+        "description": "男の人と2人でゲームしません🙇‍♀️PS5/Switch/黒野京/だるまいずごっど/ありさか/猫/tattoo/ピアス/❤️@wahaha_n0_ha💙@Yurayura1214des🩷永遠のかのぴ @CLt8c",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 62,
+                "username": "wahaha_n0_ha"
+              },
+              {
+                "end": 92,
+                "start": 76,
+                "username": "Yurayura1214des"
+              },
+              {
+                "end": 106,
+                "start": 100,
+                "username": "CLt8c"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amazon.jp/hz/wishlist/ls…",
+                "end": 23,
+                "expanded_url": "https://www.amazon.jp/hz/wishlist/ls/1L2T9GW63Z8ZK?ref_=wl_share",
+                "start": 0,
+                "url": "https://t.co/maMl2jyVPS"
+              }
+            ]
+          }
+        },
+        "id": "1614490846409424896",
+        "is_identity_verified": false,
+        "location": "いいねは既読感覚",
+        "most_recent_tweet_id": "2112515051735421130",
+        "name": "YᑌKIᗰIチャンダヨ",
+        "pinned_tweet_id": "2109133638403235904",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614490846409424896/1786378779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109299072859533312/aC063qVt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117,
+          "following_count": 296,
+          "like_count": 18759,
+          "listed_count": 4,
+          "media_count": 1417,
+          "tweet_count": 13315
+        },
+        "url": "https://t.co/maMl2jyVPS",
+        "username": "y3_nyanko4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

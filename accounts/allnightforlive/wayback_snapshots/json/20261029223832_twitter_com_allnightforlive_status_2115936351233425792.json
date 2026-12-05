@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2115936351233425792",
+    "created_at": "2026-10-29T22:38:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T23:38:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115936351233425792"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115936351233425792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我瘋著，我醒著，我睡著，我動彈不得。好似其實耳畔的事物離我格外遙遠。\n當我清醒在預定的往後四個小時，我什麼都感覺不到。夢境很快的就掩去他的蹤跡，我依稀能意識到，我當時在被追，卻連是什麼都看不著，那裡太白了。我卻都看不清。「真的有人在追我嗎？」自從這場夢，我就逐漸失去了清醒的動力。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115936351233425792",
+        "created_at": "2026-10-29T22:38:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T23:38:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115936351233425792"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115936351233425792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我瘋著，我醒著，我睡著，我動彈不得。好似其實耳畔的事物離我格外遙遠。\n當我清醒在預定的往後四個小時，我什麼都感覺不到。夢境很快的就掩去他的蹤跡，我依稀能意識到，我當時在被追，卻連是什麼都看不著，那裡太白了。我卻都看不清。「真的有人在追我嗎？」自從這場夢，我就逐漸失去了清醒的動力。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2115936351233425792",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40429,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3714
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

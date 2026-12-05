@@ -1,0 +1,758 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124501733569167360"
+      ],
+      "media_source_tweet_id": [
+        "2124501748526318026"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2124516210650075638",
+    "created_at": "2026-11-22T14:51:50.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:51:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124516210650075638"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RT9lcSVutC",
+          "end": 53,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/1",
+          "media_key": "3_2124501733569167360",
+          "start": 30,
+          "url": "https://t.co/RT9lcSVutC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124516210650075638",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124501733569167360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124501748526318026",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 痛苦是文学的温床。 https://t.co/RT9lcSVutC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 713,
+        "media_key": "3_2124501733569167360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhIXgAAqpIB.jpg",
+        "width": 500
+      },
+      {
+        "height": 682,
+        "media_key": "3_2124501733535596544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhAXQAA5eve.jpg",
+        "width": 540
+      },
+      {
+        "height": 544,
+        "media_key": "3_2124501733543923713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhCWUAEVHLj.jpg",
+        "width": 599
+      },
+      {
+        "height": 284,
+        "media_key": "3_2124501733564932096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhHW4AAWkSG.jpg",
+        "width": 272
+      },
+      {
+        "height": 547,
+        "media_key": "3_2124501733552328704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhEWkAAOojh.jpg",
+        "width": 604
+      },
+      {
+        "height": 284,
+        "media_key": "3_2124501733531435009",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_Eg_XwAEB9mg.jpg",
+        "width": 187
+      },
+      {
+        "height": 535,
+        "media_key": "3_2124501733548154880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhDW4AAVAza.jpg",
+        "width": 595
+      },
+      {
+        "height": 468,
+        "media_key": "3_2124501733590102016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhNW8AArX1T.jpg",
+        "width": 606
+      },
+      {
+        "height": 412,
+        "media_key": "3_2124501733539774464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhBXAAAQwLB.jpg",
+        "width": 485
+      },
+      {
+        "height": 541,
+        "media_key": "3_2124501733535514624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhAWAAAxEUo.jpg",
+        "width": 601
+      },
+      {
+        "height": 544,
+        "media_key": "3_2124501733543968768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhCXAAAZc1p.jpg",
+        "width": 597
+      },
+      {
+        "height": 539,
+        "media_key": "3_2124501733598466048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhPWkAAZrlJ.jpg",
+        "width": 604
+      },
+      {
+        "height": 325,
+        "media_key": "3_2124501733556490241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhFWEAE29Y8.jpg",
+        "width": 594
+      },
+      {
+        "height": 428,
+        "media_key": "3_2124501733585924096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXu_EhMXMAAEHLj.jpg",
+        "width": 318
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124501733569167360"
+          ],
+          "media_source_tweet_id": [
+            "2124501748526318026"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2124516210650075638",
+        "created_at": "2026-11-22T14:51:50.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:51:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124516210650075638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 53,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/1",
+              "media_key": "3_2124501733569167360",
+              "start": 30,
+              "url": "https://t.co/RT9lcSVutC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124516210650075638",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124501733569167360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124501748526318026",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 痛苦是文学的温床。 https://t.co/RT9lcSVutC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124501733569167360",
+            "3_2124501733535596544",
+            "3_2124501733543923713",
+            "3_2124501733564932096",
+            "3_2124501733552328704",
+            "3_2124501733531435009",
+            "3_2124501733548154880",
+            "3_2124501733590102016",
+            "3_2124501733539774464",
+            "3_2124501733535514624",
+            "3_2124501733543968768",
+            "3_2124501733598466048",
+            "3_2124501733556490241",
+            "3_2124501733585924096"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2124501748526318026",
+        "created_at": "2026-11-22T13:54:22.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:54:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124501748526318026"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/1",
+              "media_key": "3_2124501733569167360",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/2",
+              "media_key": "3_2124501733535596544",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/3",
+              "media_key": "3_2124501733543923713",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/4",
+              "media_key": "3_2124501733564932096",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/5",
+              "media_key": "3_2124501733552328704",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/6",
+              "media_key": "3_2124501733531435009",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/7",
+              "media_key": "3_2124501733548154880",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/8",
+              "media_key": "3_2124501733590102016",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/9",
+              "media_key": "3_2124501733539774464",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/10",
+              "media_key": "3_2124501733535514624",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/11",
+              "media_key": "3_2124501733543968768",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/12",
+              "media_key": "3_2124501733598466048",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/13",
+              "media_key": "3_2124501733556490241",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            },
+            {
+              "display_url": "pic.x.com/RT9lcSVutC",
+              "end": 33,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2124501748526318026/photo/14",
+              "media_key": "3_2124501733585924096",
+              "start": 10,
+              "url": "https://t.co/RT9lcSVutC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124501748526318026",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124501733569167360"
+          },
+          {
+            "media_key": "3_2124501733535596544"
+          },
+          {
+            "media_key": "3_2124501733543923713"
+          },
+          {
+            "media_key": "3_2124501733564932096"
+          },
+          {
+            "media_key": "3_2124501733552328704"
+          },
+          {
+            "media_key": "3_2124501733531435009"
+          },
+          {
+            "media_key": "3_2124501733548154880"
+          },
+          {
+            "media_key": "3_2124501733590102016"
+          },
+          {
+            "media_key": "3_2124501733539774464"
+          },
+          {
+            "media_key": "3_2124501733535514624"
+          },
+          {
+            "media_key": "3_2124501733543968768"
+          },
+          {
+            "media_key": "3_2124501733598466048"
+          },
+          {
+            "media_key": "3_2124501733556490241"
+          },
+          {
+            "media_key": "3_2124501733585924096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2637,
+          "like_count": 71,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "痛苦是文学的温床。 https://t.co/RT9lcSVutC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2124516210650075638",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 150,
+          "like_count": 41186,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3861
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124503224312803726",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26571,
+          "following_count": 908,
+          "like_count": 40259,
+          "listed_count": 40,
+          "media_count": 4210,
+          "tweet_count": 16396
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

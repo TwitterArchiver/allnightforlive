@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2121819502568751594",
+    "created_at": "2026-11-15T04:16:06.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T05:16:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121819506779791724"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121819506779791724",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121819502568751594",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我一手養出的自己變成了這個模樣。你覺得我還好嗎？你眼中的我是什麼？\n\n你真的能接受？我逐漸想看推開你之後的表情。\n\n想抱著你，想看著你。但怎麼會感到痛苦？我明明要說的是「愛」，但怎麼會想嘔吐。\n\n那是什麼啊⋯我又開始難過了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2121819502568751594",
+        "created_at": "2026-11-15T04:16:06.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:16:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121819506779791724"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121819506779791724",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121819502568751594",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我一手養出的自己變成了這個模樣。你覺得我還好嗎？你眼中的我是什麼？\n\n你真的能接受？我逐漸想看推開你之後的表情。\n\n想抱著你，想看著你。但怎麼會感到痛苦？我明明要說的是「愛」，但怎麼會想嘔吐。\n\n那是什麼啊⋯我又開始難過了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2121819502568751594",
+        "created_at": "2026-11-15T04:16:05.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:16:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121819502568751594"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121819502568751594",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "才幾天⋯///為什麼閃躲的樣子這麼可愛⋯為什麼你逐漸妥協的模樣也這麼好笑。好想、好想繼續看到你的表情。痛苦的、快樂的，臉紅也可以。可是什麼都看不到w\n\n我真的能夠盲目的看過去嗎？這樣的人生。其實早就壞掉了。我還是不能接受自己呀。為什麼叫我不要去死？\n\n⋯那些崩潰和躁鬱是我想要的嗎。是。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2121819506779791724",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 147,
+          "like_count": 40920,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3820
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

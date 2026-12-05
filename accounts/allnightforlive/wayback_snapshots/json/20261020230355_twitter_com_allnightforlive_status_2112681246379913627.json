@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112333455375638529"
+      ],
+      "media_source_tweet_id": [
+        "2112333457426612576"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "conversation_id": "2112681246379913627",
+    "created_at": "2026-10-20T23:03:55.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T00:03:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112681246379913627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "4685749051",
+          "start": 3,
+          "username": "ProgressBar202_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xv1nZ1ukhy",
+          "end": 66,
+          "expanded_url": "https://x.com/ProgressBar202_/status/2112333457426612576/photo/1",
+          "media_key": "3_2112333455375638529",
+          "start": 43,
+          "url": "https://t.co/Xv1nZ1ukhy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112681246379913627",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2112333455375638529"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3900
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112333457426612576",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ProgressBar202_: 2026 is 80% complete. https://t.co/Xv1nZ1ukhy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 200,
+        "media_key": "3_2112333455375638529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCEFgbWoAEZ-T5.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112333455375638529"
+          ],
+          "media_source_tweet_id": [
+            "2112333457426612576"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "conversation_id": "2112681246379913627",
+        "created_at": "2026-10-20T23:03:55.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T00:03:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112681246379913627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "4685749051",
+              "start": 3,
+              "username": "ProgressBar202_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xv1nZ1ukhy",
+              "end": 66,
+              "expanded_url": "https://x.com/ProgressBar202_/status/2112333457426612576/photo/1",
+              "media_key": "3_2112333455375638529",
+              "start": 43,
+              "url": "https://t.co/Xv1nZ1ukhy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112681246379913627",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112333455375638529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3900
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112333457426612576",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ProgressBar202_: 2026 is 80% complete. https://t.co/Xv1nZ1ukhy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112333455375638529"
+          ]
+        },
+        "author_id": "4685749051",
+        "conversation_id": "2112333457426612576",
+        "created_at": "2026-10-20T00:01:56.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T01:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112333457426612576"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xv1nZ1ukhy",
+              "end": 45,
+              "expanded_url": "https://x.com/ProgressBar202_/status/2112333457426612576/photo/1",
+              "media_key": "3_2112333455375638529",
+              "start": 22,
+              "url": "https://t.co/Xv1nZ1ukhy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112333457426612576",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112333455375638529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 632,
+          "impression_count": 374888,
+          "like_count": 22770,
+          "quote_count": 520,
+          "reply_count": 112,
+          "retweet_count": 3900
+        },
+        "reply_settings": "everyone",
+        "text": "2026 is 80% complete. https://t.co/Xv1nZ1ukhy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112681246379913627",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 151,
+          "like_count": 39956,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3636
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-12-31T23:06:47.000Z",
+        "description": "Dividing the year into 100 pieces.",
+        "id": "4685749051",
+        "is_identity_verified": false,
+        "location": "UTC +0 / GMT",
+        "most_recent_tweet_id": "2112333457426612576",
+        "name": "Progress Bar 2026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4685749051/1767226687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006520269075034114/RhY-GZcE_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1438940,
+          "following_count": 1,
+          "like_count": 72,
+          "listed_count": 1104,
+          "media_count": 1091,
+          "tweet_count": 1091
+        },
+        "url": "",
+        "username": "ProgressBar202_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

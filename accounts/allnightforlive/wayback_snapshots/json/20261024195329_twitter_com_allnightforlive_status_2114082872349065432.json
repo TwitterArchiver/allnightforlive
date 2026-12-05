@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114082872349065432",
+    "created_at": "2026-10-24T19:53:29.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:53:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114082872349065432"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2114082872349065432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我不明白。我哭得像個小孩那樣，鼻子發酸，我應該要撕心裂肺的開始喊叫，結果我張大了嘴，什麼聲音都沒有，喉嚨發酸，腦子裡一片空白，我連那種惡意或者悲傷的事情都沒有，甚至不是委屈，就是好像這麼一哭，什麼都可以不管了，感覺自己好像醒了過來，我好像終於醒過來了。我是我嗎？可是⋯我在哪。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114082872349065432",
+        "created_at": "2026-10-24T19:53:29.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114082872349065432"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114082872349065432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不明白。我哭得像個小孩那樣，鼻子發酸，我應該要撕心裂肺的開始喊叫，結果我張大了嘴，什麼聲音都沒有，喉嚨發酸，腦子裡一片空白，我連那種惡意或者悲傷的事情都沒有，甚至不是委屈，就是好像這麼一哭，什麼都可以不管了，感覺自己好像醒了過來，我好像終於醒過來了。我是我嗎？可是⋯我在哪。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114082872349065432",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40068,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3660
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

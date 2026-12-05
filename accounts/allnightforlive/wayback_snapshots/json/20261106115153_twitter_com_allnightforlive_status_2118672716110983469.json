@@ -1,0 +1,169 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2118672702466936890",
+    "created_at": "2026-11-06T11:51:53.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:51:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118672716110983469"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118672716110983469",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118672707286130800",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "⋯⋯啊其實，是瘋子。\n\n「那些把你逼瘋的人⋯」\n\n所以我是瘋子。\n\n我還是沒有逃掉，最後我還是瘋子。\n\n我不正常不合理不理性情緒化甚至還有性癮。\n\n為什麼為什麼為什麼為什麼。我逐漸的失去了合理的快樂。\n\n我要怎麼做怎麼做怎麼做？\n\n我是很糟糕很糟糕的人啊。求求你了，我求你殺了我啊⋯⋯。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2118672702466936890",
+        "created_at": "2026-11-06T11:51:53.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:51:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118672716110983469"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118672716110983469",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118672707286130800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "⋯⋯啊其實，是瘋子。\n\n「那些把你逼瘋的人⋯」\n\n所以我是瘋子。\n\n我還是沒有逃掉，最後我還是瘋子。\n\n我不正常不合理不理性情緒化甚至還有性癮。\n\n為什麼為什麼為什麼為什麼。我逐漸的失去了合理的快樂。\n\n我要怎麼做怎麼做怎麼做？\n\n我是很糟糕很糟糕的人啊。求求你了，我求你殺了我啊⋯⋯。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2118672702466936890",
+        "created_at": "2026-11-06T11:51:51.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118672707286130800"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118672707286130800",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118672702466936890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "為什麼是我，為什麼不愛我？我不夠嗎？我做得不夠好嗎？求你了愛我吧。我什麼都可以做的。心臟大腦子宮腎臟肝臟，你還有什麼不能夠奪走的？求你了。為什麼不殺了我，卻還是這麼希望我活著？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2118672716110983469",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 152,
+          "like_count": 40622,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3743
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

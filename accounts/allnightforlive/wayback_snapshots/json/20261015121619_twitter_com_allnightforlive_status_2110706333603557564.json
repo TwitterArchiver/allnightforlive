@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2110706333603557564",
+    "created_at": "2026-10-15T12:16:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T13:16:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110706333603557564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "939535101213384704",
+          "start": 3,
+          "username": "RIP2_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110706333603557564",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110296375443538254",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RIP2_: 大鬱を乗り越え、今がある身として思う事は\nあの頃は励ましの言葉も全て否定に聞こえていて\n言葉を受け取る仕組に明らかなバグが起きていたよね、と感じる。\n「頑張れ」は突き放されたと感じるし\n「そんなことない」は相手するの面倒なんだ、とか。\n脳内でどう変換されて…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2110706333603557564",
+        "created_at": "2026-10-15T12:16:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:16:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110706333603557564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "939535101213384704",
+              "start": 3,
+              "username": "RIP2_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110706333603557564",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110296375443538254",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RIP2_: 大鬱を乗り越え、今がある身として思う事は\nあの頃は励ましの言葉も全て否定に聞こえていて\n言葉を受け取る仕組に明らかなバグが起きていたよね、と感じる。\n「頑張れ」は突き放されたと感じるし\n「そんなことない」は相手するの面倒なんだ、とか。\n脳内でどう変換されて…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "939535101213384704",
+        "conversation_id": "2110296375443538254",
+        "created_at": "2026-10-14T09:07:17.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110296375443538254"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110296375443538254",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 7289,
+          "like_count": 289,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "大鬱を乗り越え、今がある身として思う事は\nあの頃は励ましの言葉も全て否定に聞こえていて\n言葉を受け取る仕組に明らかなバグが起きていたよね、と感じる。\n「頑張れ」は突き放されたと感じるし\n「そんなことない」は相手するの面倒なんだ、とか。\n脳内でどう変換されてたのかは自分でもわからない"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2110706333603557564",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39735,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3585
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-09T16:39:58.000Z",
+        "description": "♱ 狂信崇拝 ♱ フォロー非推奨 ♱ ご依頼はHPから ♱ 制作中フリゲ #マーダグラム ♱ 𝕴𝖓𝖋𝖔 @RIP2_x 𝕾𝖚𝖇 @RIP2x_ ♱ skeb https://t.co/6K4TEFrhng",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 44,
+                "start": 37,
+                "tag": "マーダグラム"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 59,
+                "start": 52,
+                "username": "RIP2_x"
+              },
+              {
+                "end": 71,
+                "start": 64,
+                "username": "RIP2x_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@RIP2_",
+                "end": 102,
+                "expanded_url": "https://skeb.jp/@RIP2_",
+                "start": 79,
+                "url": "https://t.co/6K4TEFrhng"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "krnkyrip.net",
+                "end": 23,
+                "expanded_url": "https://www.krnkyrip.net/",
+                "start": 0,
+                "url": "https://t.co/v3I2wKEYqE"
+              }
+            ]
+          }
+        },
+        "id": "939535101213384704",
+        "is_identity_verified": false,
+        "location": "ご依頼受付中 (10月末納期から）",
+        "most_recent_tweet_id": "2110571019492806893",
+        "name": "♱黒野京♱",
+        "pinned_tweet_id": "2100529376815464491",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/939535101213384704/1677559324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987836995255828480/m--gp6-A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111748,
+          "following_count": 109,
+          "like_count": 72272,
+          "listed_count": 700,
+          "media_count": 343,
+          "tweet_count": 7836
+        },
+        "url": "https://t.co/v3I2wKEYqE",
+        "username": "RIP2_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

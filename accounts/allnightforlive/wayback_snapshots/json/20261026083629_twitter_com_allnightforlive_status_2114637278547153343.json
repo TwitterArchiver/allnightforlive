@@ -1,0 +1,484 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Holidays",
+          "id": "847548225712119808",
+          "name": "Holidays"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296381531510849536",
+          "name": "New Years Eve\t"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2114637278547153343",
+    "created_at": "2026-10-26T08:36:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:36:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114637278547153343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1883002275737796608",
+          "start": 3,
+          "username": "hypoxicneurotic"
+        },
+        {
+          "end": 30,
+          "id": "404334116",
+          "start": 21,
+          "username": "fxzkshvt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114637278547153343",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114251174081954164",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hypoxicneurotic: @fxzkshvt my dad killed himself on his birthday and even more cunt he was born on new years so like thats pretty fucki…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296381531510849536",
+              "name": "New Years Eve\t"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2114637278547153343",
+        "created_at": "2026-10-26T08:36:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:36:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114637278547153343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1883002275737796608",
+              "start": 3,
+              "username": "hypoxicneurotic"
+            },
+            {
+              "end": 30,
+              "id": "404334116",
+              "start": 21,
+              "username": "fxzkshvt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114637278547153343",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114251174081954164",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hypoxicneurotic: @fxzkshvt my dad killed himself on his birthday and even more cunt he was born on new years so like thats pretty fucki…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883002275737796608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296381531510849536",
+              "name": "New Years Eve\t"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2114059174808080545",
+        "created_at": "2026-10-25T07:02:15.000Z",
+        "display_text_range": [
+          10,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114251174081954164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "404334116",
+              "start": 0,
+              "username": "fxzkshvt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114251174081954164",
+        "in_reply_to_user_id": "404334116",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 38900,
+          "like_count": 3113,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114059174808080545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fxzkshvt my dad killed himself on his birthday and even more cunt he was born on new years so like thats pretty fucking crazy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114637278547153343",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40144,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3674
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T04:02:03.000Z",
+        "description": "Jade /「ジェイド」~ 17 ~ 日本語を勉強している ~ shedtwt ~ BMI 16 ~ ☆彡",
+        "id": "1883002275737796608",
+        "is_identity_verified": false,
+        "location": "Australia",
+        "most_recent_tweet_id": "2114321239347200342",
+        "name": "edaJ : ジェイド",
+        "pinned_tweet_id": "2113995737206075591",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883002275737796608/1742026324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986783503728709632/3yKgLDvB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 39,
+          "like_count": 492,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 206
+        },
+        "url": "",
+        "username": "hypoxicneurotic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-03T19:36:09.000Z",
+        "description": "🏳️‍🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/x_5am_x?stkn=O…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/x_5am_x?stkn=OTFqNDFiYzQxa2Fh&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/ikPzv1JlMY"
+              }
+            ]
+          }
+        },
+        "id": "404334116",
+        "is_identity_verified": false,
+        "location": "Canada",
+        "most_recent_tweet_id": "2114574666144821551",
+        "name": "5am",
+        "pinned_tweet_id": "1891486841028628857",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/404334116/1710887673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084406688224841728/yBiHT4d6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3480,
+          "following_count": 514,
+          "like_count": 36361,
+          "listed_count": 8,
+          "media_count": 552,
+          "tweet_count": 44033
+        },
+        "url": "https://t.co/ikPzv1JlMY",
+        "username": "fxzkshvt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

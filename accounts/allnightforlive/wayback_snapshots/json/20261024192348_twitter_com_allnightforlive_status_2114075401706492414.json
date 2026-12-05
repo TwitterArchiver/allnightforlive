@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114075401706492414",
+    "created_at": "2026-10-24T19:23:48.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:23:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114075401706492414"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2000289986369970176",
+          "start": 3,
+          "username": "xoritoconnecro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114075401706492414",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1319
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113725275678609886",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xoritoconnecro: para muchas personas la depresión de alguien solo parece ser real cuando se suicida"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114075401706492414",
+        "created_at": "2026-10-24T19:23:48.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:23:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114075401706492414"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2000289986369970176",
+              "start": 3,
+              "username": "xoritoconnecro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114075401706492414",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1319
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113725275678609886",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xoritoconnecro: para muchas personas la depresión de alguien solo parece ser real cuando se suicida"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000289986369970176",
+        "conversation_id": "2113725275678609886",
+        "created_at": "2026-10-23T20:12:31.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T21:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113725275678609886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113725275678609886",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 202,
+          "impression_count": 37969,
+          "like_count": 6145,
+          "quote_count": 31,
+          "reply_count": 35,
+          "retweet_count": 1319
+        },
+        "reply_settings": "everyone",
+        "text": "para muchas personas la depresión de alguien solo parece ser real cuando se suicida"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114075401706492414",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 152,
+          "like_count": 40017,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3655
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-14T19:41:25.000Z",
+        "description": "19 ella/elle mentally ill melomana adicta al tabaco y escitalopram\nmatch with chanjo (⁠≧⁠▽⁠≦⁠)\nmenores de 16, fachos, NSFW accs DNI",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lovetoanhe.straw.page",
+                "end": 23,
+                "expanded_url": "https://lovetoanhe.straw.page",
+                "start": 0,
+                "url": "https://t.co/xTNkD31nwZ"
+              }
+            ]
+          }
+        },
+        "id": "2000289986369970176",
+        "is_identity_verified": false,
+        "location": "george harrison ♡",
+        "most_recent_tweet_id": "2114010814487167421",
+        "name": "anhetaminofen 🇨🇱🇵🇸",
+        "pinned_tweet_id": "2105834717522137473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000289986369970176/1789144092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098448532638228483/cWbBQTOq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 260,
+          "like_count": 27356,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 6242
+        },
+        "url": "https://t.co/xTNkD31nwZ",
+        "username": "xoritoconnecro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

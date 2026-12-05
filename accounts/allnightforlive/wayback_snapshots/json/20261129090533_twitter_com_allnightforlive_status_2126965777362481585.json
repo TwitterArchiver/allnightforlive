@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2126965777362481585",
+    "created_at": "2026-11-29T09:05:33.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:05:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126965777362481585"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "773549354267320320",
+          "start": 3,
+          "username": "newjooyang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126965777362481585",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5866
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126524797559689584",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @newjooyang: 개인적으로 나는 내 상태가 별로 안좋다라는 걸 체크하는 지표가\n\n1 씻는게 귀찮아짐\n2 이불에서 나오기 싫음\n3 밥하기가 싫음\n4 누가 말걸면 짜증남 (특히 오프라인)\n\n이 단계일 때 진짜 내 자신까지 시러짐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2126965777362481585",
+        "created_at": "2026-11-29T09:05:33.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126965777362481585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "773549354267320320",
+              "start": 3,
+              "username": "newjooyang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126965777362481585",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5866
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126524797559689584",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @newjooyang: 개인적으로 나는 내 상태가 별로 안좋다라는 걸 체크하는 지표가\n\n1 씻는게 귀찮아짐\n2 이불에서 나오기 싫음\n3 밥하기가 싫음\n4 누가 말걸면 짜증남 (특히 오프라인)\n\n이 단계일 때 진짜 내 자신까지 시러짐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "773549354267320320",
+        "conversation_id": "2126524797559689584",
+        "created_at": "2026-11-28T03:53:15.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:53:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126524797559689584"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126524797559689584",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3810,
+          "impression_count": 903668,
+          "like_count": 26605,
+          "quote_count": 5173,
+          "reply_count": 1,
+          "retweet_count": 5866
+        },
+        "reply_settings": "following",
+        "text": "개인적으로 나는 내 상태가 별로 안좋다라는 걸 체크하는 지표가\n\n1 씻는게 귀찮아짐\n2 이불에서 나오기 싫음\n3 밥하기가 싫음\n4 누가 말걸면 짜증남 (특히 오프라인)\n\n이 단계일 때 진짜 내 자신까지 시러짐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2126965777362481585",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41329,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3887
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-07T15:51:52.000Z",
+        "description": "내가 어찌 타인의 수행에 간섭하리오 / https://t.co/3wAEFrFe9R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/newjooyang",
+                "end": 45,
+                "expanded_url": "https://spin-spin.com/newjooyang",
+                "start": 22,
+                "url": "https://t.co/3wAEFrFe9R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "postype.com/@craveon",
+                "end": 23,
+                "expanded_url": "https://www.postype.com/@craveon",
+                "start": 0,
+                "url": "https://t.co/SBp2kWzpMq"
+              }
+            ]
+          }
+        },
+        "id": "773549354267320320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126964819698037038",
+        "name": "주양",
+        "pinned_tweet_id": "2117588081893421064",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/773549354267320320/1698309860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932660072234299393/bYfcAqC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4737,
+          "following_count": 992,
+          "like_count": 170813,
+          "listed_count": 3,
+          "media_count": 56662,
+          "tweet_count": 666970
+        },
+        "url": "https://t.co/SBp2kWzpMq",
+        "username": "newjooyang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2124516965964525806",
+    "created_at": "2026-11-22T14:54:50.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:54:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124516965964525806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2069020209659228161",
+          "start": 3,
+          "username": "Faye_lucy0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124516965964525806",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18704
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124087701322510709",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Faye_lucy0: \"Suicide is selfish\" sorry do you want me to kill you too"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2124516965964525806",
+        "created_at": "2026-11-22T14:54:50.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:54:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124516965964525806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2069020209659228161",
+              "start": 3,
+              "username": "Faye_lucy0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124516965964525806",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18704
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124087701322510709",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Faye_lucy0: \"Suicide is selfish\" sorry do you want me to kill you too"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069020209659228161",
+        "conversation_id": "2124087701322510709",
+        "created_at": "2026-11-21T10:29:06.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:29:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124087701322510709"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124087701322510709",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3186,
+          "impression_count": 1461703,
+          "like_count": 109799,
+          "quote_count": 330,
+          "reply_count": 214,
+          "retweet_count": 18704
+        },
+        "reply_settings": "everyone",
+        "text": "\"Suicide is selfish\" sorry do you want me to kill you too"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2124516965964525806",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 150,
+          "like_count": 41193,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3862
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T11:34:15.000Z",
+        "description": "lover girl with trust issues",
+        "id": "2069020209659228161",
+        "is_identity_verified": false,
+        "location": "England, United Kingdom",
+        "most_recent_tweet_id": "2124496093342056783",
+        "name": "Faye",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069020209659228161/1783233067",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073655123666952192/WL8DF4br_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1127,
+          "following_count": 347,
+          "like_count": 654,
+          "listed_count": 3,
+          "media_count": 6,
+          "tweet_count": 3036
+        },
+        "url": "",
+        "username": "Faye_lucy0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

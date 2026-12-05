@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2108983108276191585",
+    "created_at": "2026-10-10T18:08:50.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T19:08:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108983108276191585"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2108983108276191585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "對啊好多的夢想，但一個都無法達成吧，但這一點也不怎麼重要，只是無法想新自己這麼期望的一切能夠隨意的放棄呀。\n\n因為要握著什麼才能夠保持呼吸⋯過度呼吸也是呼吸過了⋯⋯\n\n打字也成了酷刑 我不記得要說什麼了 拼字跟 腦袋 是兩個世界了⋯⋯\n\n我打的字已經不能代表我了⋯」怎麼辦」大腦一直嘶吼著"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2108983108276191585",
+        "created_at": "2026-10-10T18:08:50.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T19:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108983108276191585"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108983108276191585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "對啊好多的夢想，但一個都無法達成吧，但這一點也不怎麼重要，只是無法想新自己這麼期望的一切能夠隨意的放棄呀。\n\n因為要握著什麼才能夠保持呼吸⋯過度呼吸也是呼吸過了⋯⋯\n\n打字也成了酷刑 我不記得要說什麼了 拼字跟 腦袋 是兩個世界了⋯⋯\n\n我打的字已經不能代表我了⋯」怎麼辦」大腦一直嘶吼著"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2108983108276191585",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 151,
+          "like_count": 39291,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 3527
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

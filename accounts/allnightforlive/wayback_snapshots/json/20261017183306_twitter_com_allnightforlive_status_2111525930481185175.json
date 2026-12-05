@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111525930481185175",
+    "created_at": "2026-10-17T18:33:06.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T19:33:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111525930481185175"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111525930481185175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "閃光點會熄滅嗎？\n\n我好像也沒有看清過有那種東西。\n\n那些虛幻的好像都存在著，我不願意相信的一切都死去。\n\n如果以後能夠選一個世界投胎，就算在那個世界，被輕描淡寫的描述著那極端的痛苦，甘之如飴。\n\n打從在這裡開始就完全愛上了吧。編織銅錢，紅繩，礦物，更多的紅衣。為了你呀。第一次了解了愛。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111525930481185175",
+        "created_at": "2026-10-17T18:33:06.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:33:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111525930481185175"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111525930481185175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "閃光點會熄滅嗎？\n\n我好像也沒有看清過有那種東西。\n\n那些虛幻的好像都存在著，我不願意相信的一切都死去。\n\n如果以後能夠選一個世界投胎，就算在那個世界，被輕描淡寫的描述著那極端的痛苦，甘之如飴。\n\n打從在這裡開始就完全愛上了吧。編織銅錢，紅繩，礦物，更多的紅衣。為了你呀。第一次了解了愛。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111525930481185175",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39775,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3607
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

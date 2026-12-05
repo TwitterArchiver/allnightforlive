@@ -1,0 +1,169 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2117663349286851037",
+    "created_at": "2026-11-03T17:01:04.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:01:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117663363673313304"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2117663363673313304",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117663359323807807",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "為什麼總是明天，為什麼總是下一次，為什麼總是再一刻？\n我缺少的那一塊到底在哪裡？\n為什麼⋯我的人生才過了半個月，卻如同一篇小說？\n「你經歷的很複雜」\n「你真的很誇張」\n「我從來沒有⋯」\n可是我寧願你拿起小刀剖析我的血管和皮囊⋯。求求你了，不正當的愛我⋯。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2117663349286851037",
+        "created_at": "2026-11-03T17:01:04.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:01:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117663363673313304"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117663363673313304",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117663359323807807",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "為什麼總是明天，為什麼總是下一次，為什麼總是再一刻？\n我缺少的那一塊到底在哪裡？\n為什麼⋯我的人生才過了半個月，卻如同一篇小說？\n「你經歷的很複雜」\n「你真的很誇張」\n「我從來沒有⋯」\n可是我寧願你拿起小刀剖析我的血管和皮囊⋯。求求你了，不正當的愛我⋯。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2117663349286851037",
+        "created_at": "2026-11-03T17:01:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:01:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117663359323807807"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117663359323807807",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117663355905380556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我好髒⋯我好髒⋯，我連說出來的話都離不開那一切⋯，我好髒對吧⋯？我甚至沒有辦法對一個人說，我真的覺得自己好髒你能不能別碰我，就當我有傳染病那樣的嫌惡我⋯。求求你們了⋯別憐惜我⋯求求你們都學會厭惡我⋯。我好髒啊⋯為什麼呢⋯說著都不是我的錯卻仍然承受著我的錯誤。\n快說出口啊你的厭惡。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2117663367762772170",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 153,
+          "like_count": 40554,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3737
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

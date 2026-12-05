@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2109660452179570912",
+    "created_at": "2026-10-12T15:00:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:00:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109660452179570912"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1944687762990673920",
+          "start": 3,
+          "username": "RxIremide"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109660452179570912",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9222
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109320873836437889",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RxIremide: Stages of X\n\n1. You create an X account.\n2. You didn’t understand it.\n3. So you left for a few months/years.\n4. Then you ret…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2109660452179570912",
+        "created_at": "2026-10-12T15:00:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:00:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109660452179570912"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1944687762990673920",
+              "start": 3,
+              "username": "RxIremide"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109660452179570912",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9222
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109320873836437889",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RxIremide: Stages of X\n\n1. You create an X account.\n2. You didn’t understand it.\n3. So you left for a few months/years.\n4. Then you ret…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1944687762990673920",
+        "conversation_id": "2109320873836437889",
+        "created_at": "2026-10-11T16:31:00.000Z",
+        "display_text_range": [
+          0,
+          213
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T17:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109320873836437889"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109320873836437889",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 528,
+          "impression_count": 275661,
+          "like_count": 24341,
+          "quote_count": 474,
+          "reply_count": 326,
+          "retweet_count": 9222
+        },
+        "reply_settings": "everyone",
+        "text": "Stages of X\n\n1. You create an X account.\n2. You didn’t understand it.\n3. So you left for a few months/years.\n4. Then you returned.\n5. Now you are addicted and can’t go a day without it. 😂😭\n\nRepost if this was you."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2109660452179570912",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39621,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 3570
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T09:18:24.000Z",
+        "description": "Pharmacy student | Tried to be normal once,worst two minutes of my life",
+        "id": "1944687762990673920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109658851209249085",
+        "name": "Iremide",
+        "pinned_tweet_id": "2109389828294930634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944687762990673920/1790230064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103003383221100544/X4DQ3Wax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1705,
+          "following_count": 1588,
+          "like_count": 6542,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 2641
+        },
+        "url": "",
+        "username": "RxIremide",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

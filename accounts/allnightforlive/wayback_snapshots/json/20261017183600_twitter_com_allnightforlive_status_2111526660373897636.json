@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111526660373897636",
+    "created_at": "2026-10-17T18:36:00.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T19:36:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111526660373897636"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2069573892189118464",
+          "start": 3,
+          "username": "shafuchan482"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111526660373897636",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111410881166983607",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shafuchan482: 小5のffの子がいて小5！？って思ったんだけどそもそも小中学生がリス力とか0Dしなきゃいけないほど生きにくい世界ってなに？？現代は生きにくすぎるよ\n\n現実は当たり前のように息がしにくくて苦しいしインターネットに逃げても誰か誰かを傷つけてる…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111526660373897636",
+        "created_at": "2026-10-17T18:36:00.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:36:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111526660373897636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2069573892189118464",
+              "start": 3,
+              "username": "shafuchan482"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111526660373897636",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111410881166983607",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shafuchan482: 小5のffの子がいて小5！？って思ったんだけどそもそも小中学生がリス力とか0Dしなきゃいけないほど生きにくい世界ってなに？？現代は生きにくすぎるよ\n\n現実は当たり前のように息がしにくくて苦しいしインターネットに逃げても誰か誰かを傷つけてる…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069573892189118464",
+        "conversation_id": "2111410881166983607",
+        "created_at": "2026-10-17T10:55:56.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:55:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111410881166983607"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111410881166983607",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 7866,
+          "like_count": 547,
+          "quote_count": 12,
+          "reply_count": 6,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "小5のffの子がいて小5！？って思ったんだけどそもそも小中学生がリス力とか0Dしなきゃいけないほど生きにくい世界ってなに？？現代は生きにくすぎるよ\n\n現実は当たり前のように息がしにくくて苦しいしインターネットに逃げても誰か誰かを傷つけてる\n\nこんな世の中が普通ってこの世界おかしくない？？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111526660373897636",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39785,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3608
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-24T00:12:26.000Z",
+        "description": "ljc l5 病み垢 ときどき👊🩸\n女の子の病み垢は基本フォロバ100です\n↑プロフィールに性別書いてあったらします𐔌ᐡᴗ͈ ̫ ᴗ͈ᐡ𐦯\n.⋆𝜗𝜚 ┈┈┈ ⋯ ┈┈┈ 𝜗𝜚 ┈┈┈ ⋯ ┈┈┈\n病んでる精神疾患持ち社会不適合者不登校バイセクシャル引きこもりおたく",
+        "id": "2069573892189118464",
+        "is_identity_verified": false,
+        "location": "いんたーねっと",
+        "most_recent_tweet_id": "2111475902257549735",
+        "name": "社不ちゃん",
+        "pinned_tweet_id": "2110606589673820527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069573892189118464/1782263267",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109513296747655168/H3wQAYon_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 479,
+          "following_count": 176,
+          "like_count": 12750,
+          "listed_count": 10,
+          "media_count": 78,
+          "tweet_count": 3410
+        },
+        "url": "",
+        "username": "shafuchan482",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2109659736262201779",
+    "created_at": "2026-10-12T14:57:31.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T15:57:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109659736262201779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1016445275328696327",
+          "start": 3,
+          "username": "AllportBill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109659736262201779",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17620
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109095701775065549",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AllportBill: 강간은 저항하지 않아야 생존확률이 올라가는데 한국은 강간에 저항하지 않으면 강간이 강간이 아니라고 판단함 이게 진짜 문제라고 생각함"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2109659736262201779",
+        "created_at": "2026-10-12T14:57:31.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:57:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109659736262201779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1016445275328696327",
+              "start": 3,
+              "username": "AllportBill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109659736262201779",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17620
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109095701775065549",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AllportBill: 강간은 저항하지 않아야 생존확률이 올라가는데 한국은 강간에 저항하지 않으면 강간이 강간이 아니라고 판단함 이게 진짜 문제라고 생각함"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1016445275328696327",
+        "conversation_id": "2109095701775065549",
+        "created_at": "2026-10-11T01:36:15.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109095701775065549"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109095701775065549",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4267,
+          "impression_count": 4705807,
+          "like_count": 141425,
+          "quote_count": 775,
+          "reply_count": 191,
+          "retweet_count": 17620
+        },
+        "reply_settings": "everyone",
+        "text": "강간은 저항하지 않아야 생존확률이 올라가는데 한국은 강간에 저항하지 않으면 강간이 강간이 아니라고 판단함 이게 진짜 문제라고 생각함"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2109659736262201779",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39611,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 3568
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-09T22:13:33.000Z",
+        "description": "새삼 내가 이 사람의 친구가 될 수 있었다고 생각하니 눈물이 났다",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pushoong.com/ask/1035011699",
+                "end": 23,
+                "expanded_url": "https://pushoong.com/ask/1035011699",
+                "start": 0,
+                "url": "https://t.co/flWeUF6NVl"
+              }
+            ]
+          }
+        },
+        "id": "1016445275328696327",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109632880527987077",
+        "name": "닐힐",
+        "pinned_tweet_id": "2096245472629506285",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1016445275328696327/1789375461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108833704873541632/S3apO2r-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 207,
+          "like_count": 6213,
+          "listed_count": 2,
+          "media_count": 378,
+          "tweet_count": 9162
+        },
+        "url": "https://t.co/flWeUF6NVl",
+        "username": "AllportBill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

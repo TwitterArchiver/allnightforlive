@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2107540037227491357",
+    "created_at": "2026-10-06T18:34:35.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T19:34:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107540037227491357"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107540037227491357",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "因為言行是對自己的投射⋯所以才會這麼在乎吧？\n\n你一直提白騎士綜合症，甚至一直要我去轉述那樣的訊息，但其實你一點也不比我更不了解。\n\n你想要依別人的口轉述你想要聽到的訊息。\n\n你想診斷自己，所以問了我這個症狀。\n\n但說真的根本就不能相信這張聽起來及其「網路病症」的疾病真實存在。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107540037227491357",
+        "created_at": "2026-10-06T18:34:35.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T19:34:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107540037227491357"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107540037227491357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "因為言行是對自己的投射⋯所以才會這麼在乎吧？\n\n你一直提白騎士綜合症，甚至一直要我去轉述那樣的訊息，但其實你一點也不比我更不了解。\n\n你想要依別人的口轉述你想要聽到的訊息。\n\n你想診斷自己，所以問了我這個症狀。\n\n但說真的根本就不能相信這張聽起來及其「網路病症」的疾病真實存在。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2107540040218014090",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 150,
+          "like_count": 38957,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 3494
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

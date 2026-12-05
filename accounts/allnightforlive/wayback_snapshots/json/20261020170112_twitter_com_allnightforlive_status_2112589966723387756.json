@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112473320620978176"
+      ],
+      "media_source_tweet_id": [
+        "2112483972055990478"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "conversation_id": "2112589966723387756",
+    "created_at": "2026-10-20T17:01:12.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T18:01:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112589966723387756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1647107328544739328",
+          "start": 3,
+          "username": "popico_pi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UuEUlBTiXM",
+          "end": 75,
+          "expanded_url": "https://x.com/popico_pi/status/2112483972055990478/photo/1",
+          "media_key": "3_2112473320620978176",
+          "start": 52,
+          "url": "https://t.co/UuEUlBTiXM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112589966723387756",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112473320620978176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1837
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112483972055990478",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @popico_pi: 『屋上ってさ。人生のいちばん上か、いちばん下の人しかいない気がしない？』 https://t.co/UuEUlBTiXM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 934,
+        "media_key": "3_2112473320620978176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEDSvEacAAtazP.jpg",
+        "width": 664
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112473320620978176"
+          ],
+          "media_source_tweet_id": [
+            "2112483972055990478"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "conversation_id": "2112589966723387756",
+        "created_at": "2026-10-20T17:01:12.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112589966723387756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1647107328544739328",
+              "start": 3,
+              "username": "popico_pi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UuEUlBTiXM",
+              "end": 75,
+              "expanded_url": "https://x.com/popico_pi/status/2112483972055990478/photo/1",
+              "media_key": "3_2112473320620978176",
+              "start": 52,
+              "url": "https://t.co/UuEUlBTiXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112589966723387756",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112473320620978176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1837
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112483972055990478",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @popico_pi: 『屋上ってさ。人生のいちばん上か、いちばん下の人しかいない気がしない？』 https://t.co/UuEUlBTiXM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112473320620978176"
+          ]
+        },
+        "author_id": "1647107328544739328",
+        "conversation_id": "2112483972055990478",
+        "created_at": "2026-10-20T10:00:01.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112483972055990478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UuEUlBTiXM",
+              "end": 60,
+              "expanded_url": "https://x.com/popico_pi/status/2112483972055990478/photo/1",
+              "media_key": "3_2112473320620978176",
+              "start": 37,
+              "url": "https://t.co/UuEUlBTiXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112483972055990478",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112473320620978176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2140,
+          "impression_count": 237613,
+          "like_count": 27055,
+          "quote_count": 41,
+          "reply_count": 60,
+          "retweet_count": 1837
+        },
+        "reply_settings": "everyone",
+        "text": "『屋上ってさ。人生のいちばん上か、いちばん下の人しかいない気がしない？』 https://t.co/UuEUlBTiXM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112589966723387756",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 151,
+          "like_count": 39937,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3631
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-15T05:19:43.000Z",
+        "description": "しがない個人Vtuberです ∥ 絵も描きます\nタグ▶︎ #なにしてはる / FA #描いてはる\nマロ▶︎ https://t.co/iGso7MU3eF",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 36,
+                "start": 29,
+                "tag": "なにしてはる"
+              },
+              {
+                "end": 48,
+                "start": 42,
+                "tag": "描いてはる"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.gd/yoSAM",
+                "end": 77,
+                "expanded_url": "https://x.gd/yoSAM",
+                "start": 54,
+                "url": "https://t.co/iGso7MU3eF"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@shiteharu?si=…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@shiteharu?si=Z3udaDQwod0QvZXd",
+                "start": 0,
+                "url": "https://t.co/jIhOOkxAWj"
+              }
+            ]
+          }
+        },
+        "id": "1647107328544739328",
+        "is_identity_verified": false,
+        "location": "AI学習✖️",
+        "most_recent_tweet_id": "2112486205405433941",
+        "name": "してはる",
+        "pinned_tweet_id": "2091163483236970721",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647107328544739328/1773616649",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031829838768836608/jcYBFusF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51888,
+          "following_count": 126,
+          "like_count": 20444,
+          "listed_count": 126,
+          "media_count": 82,
+          "tweet_count": 1946
+        },
+        "url": "https://t.co/jIhOOkxAWj",
+        "username": "popico_pi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

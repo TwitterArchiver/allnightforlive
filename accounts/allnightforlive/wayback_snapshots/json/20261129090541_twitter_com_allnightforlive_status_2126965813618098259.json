@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2126965813618098259",
+    "created_at": "2026-11-29T09:05:41.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:05:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126965813618098259"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2005291509634236416",
+          "start": 3,
+          "username": "eksrka80"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126965813618098259",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4558
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126634984098472144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eksrka80: 우울증 증명하는 방법 : 죽기"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2126965813618098259",
+        "created_at": "2026-11-29T09:05:41.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:05:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126965813618098259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2005291509634236416",
+              "start": 3,
+              "username": "eksrka80"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126965813618098259",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4558
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126634984098472144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eksrka80: 우울증 증명하는 방법 : 죽기"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2005291509634236416",
+        "conversation_id": "2126634984098472144",
+        "created_at": "2026-11-28T11:11:05.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:11:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126634984098472144"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126634984098472144",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 575,
+          "impression_count": 252567,
+          "like_count": 22994,
+          "quote_count": 196,
+          "reply_count": 43,
+          "retweet_count": 4558
+        },
+        "reply_settings": "everyone",
+        "text": "우울증 증명하는 방법 : 죽기"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2126965813618098259",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41332,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3888
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-28T14:56:22.000Z",
+        "description": "🫧 | 우인: @486_you | 「@yobiillsang @rilakkumamom @huzu_na2 @mhylkmk」 | 이별은 블락 | 연락 느리지만 좋아해요❕",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 8,
+                "username": "486_you"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "yobiillsang"
+              },
+              {
+                "end": 46,
+                "start": 33,
+                "username": "rilakkumamom"
+              },
+              {
+                "end": 56,
+                "start": 47,
+                "username": "huzu_na2"
+              },
+              {
+                "end": 65,
+                "start": 57,
+                "username": "mhylkmk"
+              }
+            ]
+          }
+        },
+        "id": "2005291509634236416",
+        "is_identity_verified": false,
+        "location": "나만의 비상탈출구",
+        "most_recent_tweet_id": "2126634984098472144",
+        "name": "단감이",
+        "pinned_tweet_id": "2088231723691856177",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2005291509634236416/1775902125",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091519520758538240/BWqwItDy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 833,
+          "following_count": 790,
+          "like_count": 34254,
+          "listed_count": 9,
+          "media_count": 4,
+          "tweet_count": 2312
+        },
+        "url": "",
+        "username": "eksrka80",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2117663349286851037",
+    "created_at": "2026-11-03T17:01:01.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:01:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117663349286851037"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2117663349286851037",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "如果能感到開心就好了。\n\n如果我有一天能夠完全戒掉自慰然後去得到快樂，我不會再恐懼情感就好了。\n\n我要怎麼辦呢。或許對方就是覺得我說的話太多呢？或許他也覺得我不夠聰明。\n\n答案總是那樣，不要招惹，不要在乎，情緒並不是唯一。\n\n不知道「決定」的勇氣從哪裡來，捂住了嘴。我確信自己不屬於這裡。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2117663349286851037",
+        "created_at": "2026-11-03T17:01:01.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117663349286851037"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117663349286851037",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "如果能感到開心就好了。\n\n如果我有一天能夠完全戒掉自慰然後去得到快樂，我不會再恐懼情感就好了。\n\n我要怎麼辦呢。或許對方就是覺得我說的話太多呢？或許他也覺得我不夠聰明。\n\n答案總是那樣，不要招惹，不要在乎，情緒並不是唯一。\n\n不知道「決定」的勇氣從哪裡來，捂住了嘴。我確信自己不屬於這裡。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2117663363673313304",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 153,
+          "like_count": 40554,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3736
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

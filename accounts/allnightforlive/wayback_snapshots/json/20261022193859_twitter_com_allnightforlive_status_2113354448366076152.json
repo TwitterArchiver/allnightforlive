@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2113354448366076152",
+    "created_at": "2026-10-22T19:38:59.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T20:38:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113354448366076152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2089811326302334976",
+          "start": 3,
+          "username": "6iy06_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113354448366076152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 389
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112861627158802719",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @6iy06_: 珍惜当下的意思是我们没有未来"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2113354448366076152",
+        "created_at": "2026-10-22T19:38:59.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T20:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113354448366076152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2089811326302334976",
+              "start": 3,
+              "username": "6iy06_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113354448366076152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 389
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112861627158802719",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @6iy06_: 珍惜当下的意思是我们没有未来"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089811326302334976",
+        "conversation_id": "2112861627158802719",
+        "created_at": "2026-10-21T11:00:41.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112861627158802719"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112861627158802719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 69507,
+          "like_count": 2913,
+          "quote_count": 35,
+          "reply_count": 266,
+          "retweet_count": 389
+        },
+        "reply_settings": "everyone",
+        "text": "珍惜当下的意思是我们没有未来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2113354448366076152",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 152,
+          "like_count": 39997,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3644
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T20:34:27.000Z",
+        "description": "纳尼 我只是一個神秘人。\n天秤infj｜^～^",
+        "id": "2089811326302334976",
+        "is_identity_verified": false,
+        "location": "你覺得我是一個怎樣的人",
+        "most_recent_tweet_id": "2112951786323538150",
+        "name": "6iy06^",
+        "pinned_tweet_id": "2089820165810589842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089811326302334976/1787238322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089814149677162496/b-FjtFWF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 24,
+          "like_count": 971,
+          "listed_count": 1,
+          "media_count": 33,
+          "tweet_count": 465
+        },
+        "url": "",
+        "username": "6iy06_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

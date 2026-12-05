@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2111392514242744355",
+    "created_at": "2026-10-17T09:42:57.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:42:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111392514242744355"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111392514242744355",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "循環往復。\n第一次失去了原本屬於這個詞的意義。第一次，第二次，直到一切變得習以為常。\n\n於是最後一次殺死了一切。全部都戛然而止，意味著這一切都變得不重要了。\n\n新的東西產生，適應變成了本能。\n那些無法做到的被殺死，或是在某個角落對那些人伸出腳，「絆倒」——這麼做著。\n\n「物競天擇」你說著。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2111392514242744355",
+        "created_at": "2026-10-17T09:42:57.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:42:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111392514242744355"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111392514242744355",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "循環往復。\n第一次失去了原本屬於這個詞的意義。第一次，第二次，直到一切變得習以為常。\n\n於是最後一次殺死了一切。全部都戛然而止，意味著這一切都變得不重要了。\n\n新的東西產生，適應變成了本能。\n那些無法做到的被殺死，或是在某個角落對那些人伸出腳，「絆倒」——這麼做著。\n\n「物競天擇」你說著。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2111392514242744355",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39754,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3591
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

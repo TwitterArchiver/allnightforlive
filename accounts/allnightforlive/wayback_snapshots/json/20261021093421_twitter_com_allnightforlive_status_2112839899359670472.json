@@ -1,0 +1,459 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112714994928496640",
+        "3_2112715001362616320",
+        "3_2112715007939264512",
+        "3_2112715013605801984"
+      ],
+      "media_source_tweet_id": [
+        "2112715020459233386",
+        "2112715020459233386",
+        "2112715020459233386",
+        "2112715020459233386"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112839899359670472",
+    "created_at": "2026-10-21T09:34:21.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T10:34:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112839899359670472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1515668818013696000",
+          "start": 3,
+          "username": "jym66662"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/k4nhzGx9Iz",
+          "end": 122,
+          "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+          "media_key": "3_2112714994928496640",
+          "start": 99,
+          "url": "https://t.co/k4nhzGx9Iz"
+        },
+        {
+          "display_url": "pic.x.com/k4nhzGx9Iz",
+          "end": 122,
+          "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+          "media_key": "3_2112715001362616320",
+          "start": 99,
+          "url": "https://t.co/k4nhzGx9Iz"
+        },
+        {
+          "display_url": "pic.x.com/k4nhzGx9Iz",
+          "end": 122,
+          "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+          "media_key": "3_2112715007939264512",
+          "start": 99,
+          "url": "https://t.co/k4nhzGx9Iz"
+        },
+        {
+          "display_url": "pic.x.com/k4nhzGx9Iz",
+          "end": 122,
+          "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+          "media_key": "3_2112715013605801984",
+          "start": 99,
+          "url": "https://t.co/k4nhzGx9Iz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112839899359670472",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112714994928496640"
+      },
+      {
+        "media_key": "3_2112715001362616320"
+      },
+      {
+        "media_key": "3_2112715007939264512"
+      },
+      {
+        "media_key": "3_2112715013605801984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 248
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112715020459233386",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jym66662: 说到最近PCL无法下载我的世界，我突然想起来了我小时候还干过一件挺傻逼的事情\n\n大概是小学四五年级的时候，我被几个同学拉着去迷你世界里炸别人的房子，破坏其他玩家的建筑… https://t.co/k4nhzGx9Iz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2112714994928496640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHfGCBasAAlctb.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2112715001362616320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHfGZ_bkAA2PnD.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2112715007939264512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHfGyfbQAAVFXI.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2112715013605801984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHfHHmbwAA4Ju1.jpg",
+        "width": 1919
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112714994928496640",
+            "3_2112715001362616320",
+            "3_2112715007939264512",
+            "3_2112715013605801984"
+          ],
+          "media_source_tweet_id": [
+            "2112715020459233386",
+            "2112715020459233386",
+            "2112715020459233386",
+            "2112715020459233386"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112839899359670472",
+        "created_at": "2026-10-21T09:34:21.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:34:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112839899359670472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1515668818013696000",
+              "start": 3,
+              "username": "jym66662"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 122,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112714994928496640",
+              "start": 99,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 122,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715001362616320",
+              "start": 99,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 122,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715007939264512",
+              "start": 99,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 122,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715013605801984",
+              "start": 99,
+              "url": "https://t.co/k4nhzGx9Iz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112839899359670472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112714994928496640"
+          },
+          {
+            "media_key": "3_2112715001362616320"
+          },
+          {
+            "media_key": "3_2112715007939264512"
+          },
+          {
+            "media_key": "3_2112715013605801984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 248
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112715020459233386",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jym66662: 说到最近PCL无法下载我的世界，我突然想起来了我小时候还干过一件挺傻逼的事情\n\n大概是小学四五年级的时候，我被几个同学拉着去迷你世界里炸别人的房子，破坏其他玩家的建筑… https://t.co/k4nhzGx9Iz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112714994928496640",
+            "3_2112715001362616320",
+            "3_2112715007939264512",
+            "3_2112715013605801984"
+          ]
+        },
+        "author_id": "1515668818013696000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112715020459233386",
+        "created_at": "2026-10-21T01:18:07.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:18:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112715020459233386"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 107,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112714994928496640",
+              "start": 84,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 107,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715001362616320",
+              "start": 84,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 107,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715007939264512",
+              "start": 84,
+              "url": "https://t.co/k4nhzGx9Iz"
+            },
+            {
+              "display_url": "pic.x.com/k4nhzGx9Iz",
+              "end": 107,
+              "expanded_url": "https://x.com/jym66662/status/2112715020459233386/photo/1",
+              "media_key": "3_2112715013605801984",
+              "start": 84,
+              "url": "https://t.co/k4nhzGx9Iz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112715020459233386",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112714994928496640"
+          },
+          {
+            "media_key": "3_2112715001362616320"
+          },
+          {
+            "media_key": "3_2112715007939264512"
+          },
+          {
+            "media_key": "3_2112715013605801984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "说到最近PCL无法下载我的世界，我突然想起来了我小时候还干过一件挺傻逼的事情\n\n大概是小学四五年级的时候，我被几个同学拉着去迷你世界里炸别人的房子，破坏其他玩家的建筑\n\n起初我其实没什么感触，甚至以为这是游戏里被允许的一种玩法。直到后来，我发现有些小孩子真的会很难过，会在聊天框里求我们不要再炸了\n\n我心里突然有些五味杂陈\n\n其实我几乎没有怎么参与，只是看着身边的同学们拿着手机嬉笑。我有点想停下来，但最后还是跟着他们去了另一个房间\n\n这一次，我一进去就很直接地说了一句：\n\n“我是来炸房的人”\n\n其实是想让他们赶紧关掉房间，或者把我们踢出去，至少还能保住些什么\n\n结果房间里一个名字看起来像女生的玩家回复我：\n\n“你好呀，来炸房的人，你也可以和我们一起来玩，为什么要炸房？”\n\n我的天…\n\n我到现在都记得这句话\n\n不知道为什么，当时心里突然特别难受，甚至有些反胃，脑袋胀的想死\n\n我想，那些孩子可能每天放学以后，写完作业，就打开游戏，一点一点地修建自己的小房子。今天盖一个屋顶，明天修一条路，慢慢地把一块空地变成属于自己的小花园\n\n而我们就这么跑进来，把它炸了，毁灭\n\n更让我难受的是，那个女孩甚至没有骂我。她只是问我为什么要炸房，还邀请我一起玩\n\n我不知道该怎么形容那种感觉\n\n和他妈吃了屎一样难受\n\n当时旁边的同学还在嘻嘻哈哈，我却已经不太想玩了。后来索性关掉手机，回家吃饭休息，装作什么都没发生\n\n我一直忘不掉她说的那句话\n\n后来我尝试加上了那个女生的游戏好友，想帮她把房子重新建起来。再后来，我们还真的一起修了很久很久。那天玩得太晚，第二天的作业也没写完，还被家里人骂了一顿\n\n不过我心里倒是挺开心的\n\n现在已经是2026年了，偶尔还有朋友夸我在《Minecraft》里建筑做得不错。我想，这可能也和小时候那些建造的经历有关。\n\n也是那次我才发现，原来盖一间房子这么麻烦，要一点一点地放方块，琢磨哪里好看，哪里不合适，有时候修错了还要拆掉重来\n\n可当初我们炸掉它们的时候，好像根本没花多少时间\n\n挺奇怪的\n\n小时候总觉得游戏里的东西没什么大不了，长大以后反而越来越觉得，有些东西即使不值钱，也不该被随随便便毁掉\n\n人和人之间其实也差不多。我们总有各种各样的矛盾，总觉得自己有这样那样的理由，可那些毫不相干的人，为什么要替我们的情绪付出代价呢？\n\n我已经记不清那个女孩游戏的名字，也不记得那间房子最后建成了什么样子\n\n只是偶尔想起这件事，还是会觉得有点难过\n\n不知道她后来有没有继续玩那个游戏，有没有在别的地方建起新的房子\n\n也不知道她还记不记得，很多年前，有个莫名其妙的小孩跑进她的房间，说自己是来炸房的\n\n她只是很普通地回了一句\n\n“你好呀，来炸房的人。”\n\n怎么说呢\n\n有些人花了很久才建起来的小世界，在另一些人眼里，可能真的只是一场几分钟的游戏\n\n↓↓↓我之前搭建的一些小玩意"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 372,
+          "impression_count": 72314,
+          "like_count": 2464,
+          "quote_count": 20,
+          "reply_count": 93,
+          "retweet_count": 248
+        },
+        "reply_settings": "everyone",
+        "text": "说到最近PCL无法下载我的世界，我突然想起来了我小时候还干过一件挺傻逼的事情\n\n大概是小学四五年级的时候，我被几个同学拉着去迷你世界里炸别人的房子，破坏其他玩家的建筑 https://t.co/k4nhzGx9Iz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112839899359670472",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 152,
+          "like_count": 39958,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3639
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-17T12:29:50.000Z",
+        "description": "假如生活欺骗了你，不要悲伤，不要心急！忧郁的日子里须要镇静，相信吧，快乐的日子将会来临！心儿永远向往着未来…keep this Friendship. i hope u the best too in. your career.and stay positive.",
+        "id": "1515668818013696000",
+        "is_identity_verified": false,
+        "location": "加拿大 温哥华",
+        "most_recent_tweet_id": "2112811160886280615",
+        "name": "作业homework",
+        "pinned_tweet_id": "1992563536263049420",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1515668818013696000/1699370877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024807860392296448/Juy1qxhi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 643,
+          "like_count": 1579,
+          "listed_count": 0,
+          "media_count": 758,
+          "tweet_count": 4172
+        },
+        "url": "",
+        "username": "jym66662",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

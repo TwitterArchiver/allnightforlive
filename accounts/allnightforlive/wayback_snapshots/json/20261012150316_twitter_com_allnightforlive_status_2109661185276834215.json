@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2109661185276834215",
+    "created_at": "2026-10-12T15:03:16.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:03:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109661185276834215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2030095657705598976",
+          "start": 3,
+          "username": "gouyokunainkya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109661185276834215",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3695
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109304819785908301",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gouyokunainkya: 毒親と言うには恵まれてるし、かといって健全な家族だとは思わない\nたくさん傷つけられてるのに愛されてる記憶があるせいで心の底から恨めない"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2109661185276834215",
+        "created_at": "2026-10-12T15:03:16.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109661185276834215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2030095657705598976",
+              "start": 3,
+              "username": "gouyokunainkya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109661185276834215",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3695
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109304819785908301",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gouyokunainkya: 毒親と言うには恵まれてるし、かといって健全な家族だとは思わない\nたくさん傷つけられてるのに愛されてる記憶があるせいで心の底から恨めない"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030095657705598976",
+        "conversation_id": "2109304819785908301",
+        "created_at": "2026-10-11T15:27:12.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109304819785908301"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109304819785908301",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2941,
+          "impression_count": 1480220,
+          "like_count": 40553,
+          "quote_count": 1011,
+          "reply_count": 67,
+          "retweet_count": 3695
+        },
+        "reply_settings": "everyone",
+        "text": "毒親と言うには恵まれてるし、かといって健全な家族だとは思わない\nたくさん傷つけられてるのに愛されてる記憶があるせいで心の底から恨めない"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2109661185276834215",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 152,
+          "like_count": 39639,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 3571
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T01:38:23.000Z",
+        "description": "09 美容 摂食3️⃣年生",
+        "id": "2030095657705598976",
+        "is_identity_verified": false,
+        "location": "200万貯金目標💸",
+        "most_recent_tweet_id": "2109629180199727541",
+        "name": "𝓡𝓲𝓬𝓸@頬顎下DT",
+        "pinned_tweet_id": "2088425474297082090",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030095657705598976/1786988337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079151831046107137/9gTnDMg9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 705,
+          "following_count": 231,
+          "like_count": 13022,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 432
+        },
+        "url": "",
+        "username": "gouyokunainkya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

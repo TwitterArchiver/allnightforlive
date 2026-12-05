@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2106871021865435562",
+    "created_at": "2026-10-04T22:16:10.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T23:16:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106871021865435562"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2106871021865435562",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "同理心有那麼一刻的消失了，就好像之前的共情都是假的。啊果然還是感到麻木了嗎？已經壓力大到麻木了兩天又在家裡猛猛睡了兩天但幾乎沒什麼作用呢？堪比繼續觀看父母在旁邊抱著對方給對方割腕一邊說著孩子你要好好的活下去啊——他媽的三小。我瘋了嗎？劇烈的眨眼之後發現沒有人在開玩笑。絕望了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2106871021865435562",
+        "created_at": "2026-10-04T22:16:10.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T23:16:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106871021865435562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106871021865435562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "同理心有那麼一刻的消失了，就好像之前的共情都是假的。啊果然還是感到麻木了嗎？已經壓力大到麻木了兩天又在家裡猛猛睡了兩天但幾乎沒什麼作用呢？堪比繼續觀看父母在旁邊抱著對方給對方割腕一邊說著孩子你要好好的活下去啊——他媽的三小。我瘋了嗎？劇烈的眨眼之後發現沒有人在開玩笑。絕望了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2106871021865435562",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 150,
+          "like_count": 38752,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 3468
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

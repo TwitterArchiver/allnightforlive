@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2119299844611403850",
+    "created_at": "2026-11-08T05:23:52.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:23:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119299844611403850"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1200747659608215552",
+          "start": 3,
+          "username": "xgof241"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119299844611403850",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119056452669333987",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xgof241: 一番病気が酷かった時、ずっと強い希死念慮と強迫観念に苛まれ、ほぼ毎日気が狂って40kmくらい歩いてたんですが（ほんまにキチガイ）、主治医に泣きながら電話したり、強迫観念のせいで大学の授業に出られなくなったりしていて"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2119299844611403850",
+        "created_at": "2026-11-08T05:23:52.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:23:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119299844611403850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1200747659608215552",
+              "start": 3,
+              "username": "xgof241"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119299844611403850",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119056452669333987",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xgof241: 一番病気が酷かった時、ずっと強い希死念慮と強迫観念に苛まれ、ほぼ毎日気が狂って40kmくらい歩いてたんですが（ほんまにキチガイ）、主治医に泣きながら電話したり、強迫観念のせいで大学の授業に出られなくなったりしていて"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1200747659608215552",
+        "conversation_id": "2119056452669333987",
+        "created_at": "2026-11-07T13:16:43.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:16:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119056452669333987"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119056452669333987",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 330,
+          "impression_count": 401596,
+          "like_count": 2407,
+          "quote_count": 9,
+          "reply_count": 4,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "一番病気が酷かった時、ずっと強い希死念慮と強迫観念に苛まれ、ほぼ毎日気が狂って40kmくらい歩いてたんですが（ほんまにキチガイ）、主治医に泣きながら電話したり、強迫観念のせいで大学の授業に出られなくなったりしていて"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2119299844611403850",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 150,
+          "like_count": 40714,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3778
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-30T12:05:34.000Z",
+        "description": "ウサンと読みます 🐬",
+        "id": "1200747659608215552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119059803536540019",
+        "name": "雨燦",
+        "pinned_tweet_id": "1995433879080243442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1200747659608215552/1786405669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991431732877488137/5KnZU5gh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 464,
+          "following_count": 30,
+          "like_count": 3618,
+          "listed_count": 3,
+          "media_count": 209,
+          "tweet_count": 1771
+        },
+        "url": "",
+        "username": "xgof241",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

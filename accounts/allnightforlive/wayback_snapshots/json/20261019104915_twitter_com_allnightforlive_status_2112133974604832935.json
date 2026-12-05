@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2112133974604832935",
+    "created_at": "2026-10-19T10:49:15.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:49:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112133974604832935"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2112133974604832935",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "餓吧。但看了一眼冰箱總會覺得還不如算了。\n不知道放了多久的東西，帶著怪味的冰渣，吃過一點就丟回去的食物，焦黑的、咖啡的發著怪味黏膩的液體。更不用說那會藏在把手處的蟑螂。哈哈。\n\n感覺遲早會死掉，所以扯掉了頭皮。但我沒那麼做，依舊做不到任何事情，卻仍然一直在崩潰。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2112133974604832935",
+        "created_at": "2026-10-19T10:49:15.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:49:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112133974604832935"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112133974604832935",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "餓吧。但看了一眼冰箱總會覺得還不如算了。\n不知道放了多久的東西，帶著怪味的冰渣，吃過一點就丟回去的食物，焦黑的、咖啡的發著怪味黏膩的液體。更不用說那會藏在把手處的蟑螂。哈哈。\n\n感覺遲早會死掉，所以扯掉了頭皮。但我沒那麼做，依舊做不到任何事情，卻仍然一直在崩潰。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2112133974604832935",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 151,
+          "like_count": 39786,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 3614
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

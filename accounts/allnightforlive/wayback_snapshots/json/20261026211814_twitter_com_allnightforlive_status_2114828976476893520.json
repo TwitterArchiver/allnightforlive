@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2114828976476893520",
+    "created_at": "2026-10-26T21:18:14.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T22:18:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114828976476893520"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1444965128961626114",
+          "start": 3,
+          "username": "sabo_saba15"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114828976476893520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 415
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114155003183296571",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sabo_saba15: わたしへ\n半年後自殺してますか？\n1年後自殺してますか？\n5年後自殺してますか？\n10年後自殺してますか？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2114828976476893520",
+        "created_at": "2026-10-26T21:18:14.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T22:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114828976476893520"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1444965128961626114",
+              "start": 3,
+              "username": "sabo_saba15"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114828976476893520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 415
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114155003183296571",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sabo_saba15: わたしへ\n半年後自殺してますか？\n1年後自殺してますか？\n5年後自殺してますか？\n10年後自殺してますか？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1444965128961626114",
+        "conversation_id": "2114155003183296571",
+        "created_at": "2026-10-25T00:40:06.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:40:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114155003183296571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114155003183296571",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 67,
+          "impression_count": 25111,
+          "like_count": 2637,
+          "quote_count": 16,
+          "reply_count": 19,
+          "retweet_count": 415
+        },
+        "reply_settings": "everyone",
+        "text": "わたしへ\n半年後自殺してますか？\n1年後自殺してますか？\n5年後自殺してますか？\n10年後自殺してますか？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2114828976476893520",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40280,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3688
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-04T09:58:46.000Z",
+        "description": "さよならの声は届かない",
+        "id": "1444965128961626114",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114677186229891296",
+        "name": "さぼさば",
+        "pinned_tweet_id": "1967943043945992532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1444965128961626114/1748438733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005092988419207168/5iiZXfYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 788,
+          "following_count": 436,
+          "like_count": 13660,
+          "listed_count": 4,
+          "media_count": 142,
+          "tweet_count": 3581
+        },
+        "url": "",
+        "username": "sabo_saba15",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

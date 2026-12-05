@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114700389350256640"
+      ],
+      "media_source_tweet_id": [
+        "2114700396568740041"
+      ]
+    },
+    "author_id": "1511572100225462281",
+    "conversation_id": "2115151486888079728",
+    "created_at": "2026-10-27T18:39:46.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T19:39:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115151486888079728"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1871856668818227200",
+          "start": 3,
+          "username": "SEISEI_YUYU_EX"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YIPhlQ9DEw",
+          "end": 43,
+          "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+          "media_key": "3_2114700389350256640",
+          "start": 20,
+          "url": "https://t.co/YIPhlQ9DEw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115151486888079728",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2114700389350256640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 307
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114700396568740041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SEISEI_YUYU_EX: https://t.co/YIPhlQ9DEw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 256,
+        "media_key": "3_2114700389350256640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjszMmaMAA61g_.jpg",
+        "width": 197
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114700389350256640"
+          ],
+          "media_source_tweet_id": [
+            "2114700396568740041"
+          ]
+        },
+        "author_id": "1511572100225462281",
+        "conversation_id": "2115151486888079728",
+        "created_at": "2026-10-27T18:39:46.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:39:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115151486888079728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1871856668818227200",
+              "start": 3,
+              "username": "SEISEI_YUYU_EX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YIPhlQ9DEw",
+              "end": 43,
+              "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+              "media_key": "3_2114700389350256640",
+              "start": 20,
+              "url": "https://t.co/YIPhlQ9DEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115151486888079728",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114700389350256640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 307
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114700396568740041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SEISEI_YUYU_EX: https://t.co/YIPhlQ9DEw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114700389350256640"
+          ]
+        },
+        "author_id": "1871856668818227200",
+        "conversation_id": "2114700396568740041",
+        "created_at": "2026-10-26T12:47:18.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:47:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114700396568740041"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YIPhlQ9DEw",
+              "end": 23,
+              "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+              "media_key": "3_2114700389350256640",
+              "start": 0,
+              "url": "https://t.co/YIPhlQ9DEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114700396568740041",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114700389350256640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 20026,
+          "like_count": 2404,
+          "quote_count": 8,
+          "reply_count": 2,
+          "retweet_count": 307
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YIPhlQ9DEw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2115151486888079728",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 153,
+          "like_count": 40315,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 3698
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T09:53:30.000Z",
+        "description": "不幸は止まない",
+        "id": "1871856668818227200",
+        "is_identity_verified": false,
+        "location": "ELYSIUM",
+        "most_recent_tweet_id": "2115105251728740680",
+        "name": "青々悠々",
+        "pinned_tweet_id": "2071602421760147494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871856668818227200/1742742017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048474911338037248/XNMIyi5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 578,
+          "like_count": 8806,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1295
+        },
+        "url": "",
+        "username": "SEISEI_YUYU_EX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

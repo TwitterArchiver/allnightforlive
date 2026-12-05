@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2122731216717885456",
+    "created_at": "2026-11-17T16:38:55.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T17:38:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122731216717885456"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2122731216717885456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "來月經的話會比較有情緒波動⋯嗎。\n\n啊明明我不是女T的身分更不是個男人，到底為什麼變成我連這玩意都不了解啊真的是。\n\n啊不過說著好想抱抱看著她又不知道怎麼動了——！！！好煩躁！！！！\n\n到底喜不喜歡喜不喜歡啦，不要一副就那個模樣，什麼都不管嗎！啊討厭。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2122731216717885456",
+        "created_at": "2026-11-17T16:38:55.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:38:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122731216717885456"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122731216717885456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "來月經的話會比較有情緒波動⋯嗎。\n\n啊明明我不是女T的身分更不是個男人，到底為什麼變成我連這玩意都不了解啊真的是。\n\n啊不過說著好想抱抱看著她又不知道怎麼動了——！！！好煩躁！！！！\n\n到底喜不喜歡喜不喜歡啦，不要一副就那個模樣，什麼都不管嗎！啊討厭。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2122731216717885456",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 148,
+          "like_count": 41070,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3840
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

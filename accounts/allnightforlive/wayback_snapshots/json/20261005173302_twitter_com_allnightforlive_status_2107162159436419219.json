@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2107162159436419219",
+    "created_at": "2026-10-05T17:33:02.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T18:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107162159436419219"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107162159436419219",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "如同初生前的嬰兒在那扯拉著臍帶、不安分的踹著母親，甚至將腦子正著對著她的心臟。\n\n不得不的剖開肚子，拿出的是血淋淋的我。\n\n像是把這輩子的眼淚流完一樣嘶吼著哭泣，但還是有一口氣卡在了喉嚨裡，於是用一生去將它咳出。\n\n「惡種」或許這麼稱呼就好了。\n\n才發現其實自己的出生是罪孽呀。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2107162159436419219",
+        "created_at": "2026-10-05T17:33:02.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107162159436419219"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107162159436419219",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "如同初生前的嬰兒在那扯拉著臍帶、不安分的踹著母親，甚至將腦子正著對著她的心臟。\n\n不得不的剖開肚子，拿出的是血淋淋的我。\n\n像是把這輩子的眼淚流完一樣嘶吼著哭泣，但還是有一口氣卡在了喉嚨裡，於是用一生去將它咳出。\n\n「惡種」或許這麼稱呼就好了。\n\n才發現其實自己的出生是罪孽呀。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2107162162481516891",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 150,
+          "like_count": 38922,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 3487
+        },
+        "url": "",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

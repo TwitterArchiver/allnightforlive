@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2127090235461005510",
+    "created_at": "2026-11-29T17:20:06.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:20:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127090235461005510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1874729816592912384",
+          "start": 3,
+          "username": "k_miyu__u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127090235461005510",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 512
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126968715199844600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @k_miyu__u: 私、貴方が思ってる以上に貴方のこと大好きだし大切だと思ってるよ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2127090235461005510",
+        "created_at": "2026-11-29T17:20:06.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:20:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127090235461005510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1874729816592912384",
+              "start": 3,
+              "username": "k_miyu__u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127090235461005510",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 512
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126968715199844600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @k_miyu__u: 私、貴方が思ってる以上に貴方のこと大好きだし大切だと思ってるよ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874729816592912384",
+        "conversation_id": "2126968715199844600",
+        "created_at": "2026-11-29T09:17:13.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:17:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126968715199844600"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126968715199844600",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 46286,
+          "like_count": 2484,
+          "quote_count": 55,
+          "reply_count": 5,
+          "retweet_count": 512
+        },
+        "reply_settings": "everyone",
+        "text": "私、貴方が思ってる以上に貴方のこと大好きだし大切だと思ってるよ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2127090235461005510",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41341,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 3892
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T08:10:01.000Z",
+        "description": "恋愛についての独り言",
+        "id": "1874729816592912384",
+        "is_identity_verified": false,
+        "location": "🖤",
+        "most_recent_tweet_id": "2127003940202152081",
+        "name": "みゆ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874729816592912384/1760083213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976558271285891072/ItlZ3URZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15686,
+          "following_count": 1,
+          "like_count": 2244,
+          "listed_count": 35,
+          "media_count": 0,
+          "tweet_count": 1397
+        },
+        "url": "",
+        "username": "k_miyu__u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
