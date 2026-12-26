@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2130607976662839581",
+    "created_at": "2026-12-09T10:18:21.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T11:18:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130607979565375959"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2130607979565375959",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130607976662839581",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "⋯我笑了，又哭了，我覺得我在處理，可是我在逃避一切。\n\n我怕我寫得不夠好，我怕我說得不夠精確。\n\n到頭來我只是在抒發自己的情緒而已，「受詞」「主詞」，不都是那樣嗎？\n\n我真的受夠了⋯。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2130607976662839581",
+        "created_at": "2026-12-09T10:18:21.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:18:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130607979565375959"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130607979565375959",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130607976662839581",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "⋯我笑了，又哭了，我覺得我在處理，可是我在逃避一切。\n\n我怕我寫得不夠好，我怕我說得不夠精確。\n\n到頭來我只是在抒發自己的情緒而已，「受詞」「主詞」，不都是那樣嗎？\n\n我真的受夠了⋯。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2130607976662839581",
+        "created_at": "2026-12-09T10:18:21.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:18:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130607976662839581"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130607976662839581",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可是還是好難過ww為什麼總是我？\n被特殊生騷擾到精神崩潰，被同學說是主動跟對方開戰，說我太敏感，說我情緒管理不好。\n\n所以我才要去心理諮商。\n\n「我是有思想的人」諮商師這麼說的。\n\n所以我表達，然後被彈劾，所以我思考，然後說是想太多。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2130607989858177252",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41247,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3900
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2131167184718291308",
+    "created_at": "2026-12-10T23:20:26.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T00:20:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131167184718291308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1596794857179459584",
+          "start": 3,
+          "username": "1227uwu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131167184718291308",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130914785382568342",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1227uwu: 那种。自称得过抑郁症然后痊愈了的，说抑郁症都是矫情懦弱，要靠自己走出来，走不出来就是不够努力的人，好恶心。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2131167184718291308",
+        "created_at": "2026-12-10T23:20:26.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T00:20:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131167184718291308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596794857179459584",
+              "start": 3,
+              "username": "1227uwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131167184718291308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130914785382568342",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1227uwu: 那种。自称得过抑郁症然后痊愈了的，说抑郁症都是矫情懦弱，要靠自己走出来，走不出来就是不够努力的人，好恶心。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596794857179459584",
+        "conversation_id": "2130914785382568342",
+        "created_at": "2026-12-10T06:37:29.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:37:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130914785382568342"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130914785382568342",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 11734,
+          "like_count": 423,
+          "quote_count": 10,
+          "reply_count": 25,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "那种。自称得过抑郁症然后痊愈了的，说抑郁症都是矫情懦弱，要靠自己走出来，走不出来就是不够努力的人，好恶心。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2131167184718291308",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 148,
+          "like_count": 41230,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3909
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T09:15:49.000Z",
+        "description": "轻/轻羽｜bpd｜asd｜友跨｜自伤行为｜精神状态不是很良好｜直fo会查成分选择性回｜仅记录生活｜有需要可以陪你聊天不用钱｜只是按医嘱处方正常服药",
+        "id": "1596794857179459584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130986021471113260",
+        "name": "今天过得还好吗",
+        "pinned_tweet_id": "2117525357528236426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596794857179459584/1775115230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597873722852970498/Zq1iYwd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 762,
+          "following_count": 209,
+          "like_count": 53,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 955
+        },
+        "url": "",
+        "username": "1227uwu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

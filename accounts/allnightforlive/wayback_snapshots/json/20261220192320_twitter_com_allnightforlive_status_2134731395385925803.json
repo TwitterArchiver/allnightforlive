@@ -1,0 +1,123 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2134731395385925803",
+    "created_at": "2026-12-20T19:23:20.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T20:23:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134731395385925803"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2134731395385925803",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "都快忘了冬天也適合死去呢？\n\n訃告只是一篇故事的過去，或許我駐足片刻，安寧仍然褻瀆了那樣的悲鳴。\n\n果然不愛捂著嘴。還是說了什麼。\n還是想悼念，第一次初見即為最後一面，所以生命才如此蒼白。\n\n如果能像一段枝椏被雪壓垮，在二八逝去那年，或許我也盛開過？\n\n愛美呀。可惜我不能w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2134731395385925803",
+        "created_at": "2026-12-20T19:23:20.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T20:23:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134731395385925803"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134731395385925803",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "都快忘了冬天也適合死去呢？\n\n訃告只是一篇故事的過去，或許我駐足片刻，安寧仍然褻瀆了那樣的悲鳴。\n\n果然不愛捂著嘴。還是說了什麼。\n還是想悼念，第一次初見即為最後一面，所以生命才如此蒼白。\n\n如果能像一段枝椏被雪壓垮，在二八逝去那年，或許我也盛開過？\n\n愛美呀。可惜我不能w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2134731395385925803",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41505,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3938
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

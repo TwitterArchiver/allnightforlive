@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2135413248463942114",
+    "created_at": "2026-12-22T16:32:48.000Z",
+    "display_text_range": [
+      0,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T17:32:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135413255359373775"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2135413255359373775",
+    "in_reply_to_user_id": "1511572100225462281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135413251412537706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "要怎麼做，要怎麼做，為什麼我還是這麼痛\n\n那一定只是演戲的，早就說過了那一定是演戲的。我的情緒我的痛苦，都只是被什麼放大了而已。\n\n我過得很好啊。我肯定好的不得了wwww。\n\n——所以到底憑什麼\n\n憑什麼認為自己能夠被原諒、\n\n如果能死掉就好了\n如果我能死掉就好了。\n——明明是這樣沒有用的活著的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2135413248463942114",
+        "created_at": "2026-12-22T16:32:48.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T17:32:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135413255359373775"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2135413255359373775",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135413251412537706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要怎麼做，要怎麼做，為什麼我還是這麼痛\n\n那一定只是演戲的，早就說過了那一定是演戲的。我的情緒我的痛苦，都只是被什麼放大了而已。\n\n我過得很好啊。我肯定好的不得了wwww。\n\n——所以到底憑什麼\n\n憑什麼認為自己能夠被原諒、\n\n如果能死掉就好了\n如果我能死掉就好了。\n——明明是這樣沒有用的活著的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2135413248463942114",
+        "created_at": "2026-12-22T16:32:47.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T17:32:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135413251412537706"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2135413251412537706",
+        "in_reply_to_user_id": "1511572100225462281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135413248463942114",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "為什麼我還是沒有能死掉呢、\n為什麼不是我死掉、\n\n很糟糕的、很糟糕很糟糕很糟糕的那種思想。\n\n因為做不好任何事情所以什麼都做不到、\n\n更多的喜歡我好嗎？\n\n太多的眼神了。太多了、好痛苦、看著、好痛苦、\n\n那樣的眼神我也會露出來嗎？我要怎麼讓他們能夠跟我一樣痛苦？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2135413255359373775",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 150,
+          "like_count": 41533,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3944
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2132167620275339672",
+    "created_at": "2026-12-13T17:35:49.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T18:35:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132167620275339672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1050993774984216576",
+          "start": 3,
+          "username": "Grizzly89037178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132167620275339672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131982905312469004",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @Grizzly89037178: 皆さん自分を労ってください　今日は冷えるので暖かくしてください　好きなものを見るのも良いです"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2132167620275339672",
+        "created_at": "2026-12-13T17:35:49.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:35:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132167620275339672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1050993774984216576",
+              "start": 3,
+              "username": "Grizzly89037178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132167620275339672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131982905312469004",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @Grizzly89037178: 皆さん自分を労ってください　今日は冷えるので暖かくしてください　好きなものを見るのも良いです"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1050993774984216576",
+        "conversation_id": "2131982905312469004",
+        "created_at": "2026-12-13T05:21:49.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T06:21:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131982905312469004"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131982905312469004",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 11023,
+          "like_count": 453,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "reply_settings": "following",
+        "text": "皆さん自分を労ってください　今日は冷えるので暖かくしてください　好きなものを見るのも良いです"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2132167620275339672",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 147,
+          "like_count": 41403,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3926
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-13T06:16:57.000Z",
+        "description": "🫀映像@panda23577667 🫀漫画家名義 @samezima666 R18 @yaecho18kinメタルとハツとかねふくと香水と女性優位が好きなゴア🫀クリエイターです🫀デザイナー/アニメーター/イラストレーター など https://t.co/OTmVO5RtDo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "panda23577667"
+              },
+              {
+                "end": 37,
+                "start": 25,
+                "username": "samezima666"
+              },
+              {
+                "end": 54,
+                "start": 42,
+                "username": "yaecho18kin"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "iidayaeba.booth.pm",
+                "end": 137,
+                "expanded_url": "https://iidayaeba.booth.pm/",
+                "start": 114,
+                "url": "https://t.co/OTmVO5RtDo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Grizzly890371…",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@Grizzly89037178",
+                "start": 0,
+                "url": "https://t.co/Yh2UxL9LgM"
+              }
+            ]
+          }
+        },
+        "id": "1050993774984216576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132001117072470384",
+        "name": "飯田ヤエ🫀",
+        "pinned_tweet_id": "2123962739592986943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1050993774984216576/1781681923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114902446611034113/MZmtY-bB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70955,
+          "following_count": 485,
+          "like_count": 26684,
+          "listed_count": 290,
+          "media_count": 635,
+          "tweet_count": 6475
+        },
+        "url": "https://t.co/Yh2UxL9LgM",
+        "username": "Grizzly89037178",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

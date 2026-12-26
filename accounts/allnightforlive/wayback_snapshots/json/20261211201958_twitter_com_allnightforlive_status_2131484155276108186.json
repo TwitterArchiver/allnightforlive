@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1360254348677160964",
+          "name": "Bullet journaling"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278000653416099840",
+          "name": "Writing"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1360254348677160964",
+          "name": "Bullet journaling"
+        }
+      }
+    ],
+    "conversation_id": "2131484155276108186",
+    "created_at": "2026-12-11T20:19:58.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T21:19:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131484155276108186"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1574676038210052096",
+          "start": 3,
+          "username": "aas_ker"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131484155276108186",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1583
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131242426714960097",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aas_ker: i tried journaling and it sounded like a suicide note so idk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1360254348677160964",
+              "name": "Bullet journaling"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278000653416099840",
+              "name": "Writing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1360254348677160964",
+              "name": "Bullet journaling"
+            }
+          }
+        ],
+        "conversation_id": "2131484155276108186",
+        "created_at": "2026-12-11T20:19:58.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:19:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131484155276108186"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1574676038210052096",
+              "start": 3,
+              "username": "aas_ker"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131484155276108186",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1583
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131242426714960097",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aas_ker: i tried journaling and it sounded like a suicide note so idk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1574676038210052096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1360254348677160964",
+              "name": "Bullet journaling"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278000653416099840",
+              "name": "Writing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1360254348677160964",
+              "name": "Bullet journaling"
+            }
+          }
+        ],
+        "conversation_id": "2131242426714960097",
+        "created_at": "2026-12-11T04:19:25.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:19:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131242426714960097"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131242426714960097",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 184,
+          "impression_count": 92198,
+          "like_count": 6757,
+          "quote_count": 73,
+          "reply_count": 37,
+          "retweet_count": 1583
+        },
+        "reply_settings": "everyone",
+        "text": "i tried journaling and it sounded like a suicide note so idk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2131484155276108186",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 147,
+          "like_count": 41267,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3917
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-27T08:23:57.000Z",
+        "description": "",
+        "id": "1574676038210052096",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2131482704344666317",
+        "name": "`",
+        "pinned_tweet_id": "2131482704344666317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574676038210052096/1776613566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045891438102405120/u4bxVW8h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46130,
+          "following_count": 17526,
+          "like_count": 5433,
+          "listed_count": 15,
+          "media_count": 38,
+          "tweet_count": 2001
+        },
+        "url": "",
+        "username": "aas_ker",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

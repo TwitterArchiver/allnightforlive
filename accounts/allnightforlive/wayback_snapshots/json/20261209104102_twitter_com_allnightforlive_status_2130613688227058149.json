@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2130613688227058149",
+    "created_at": "2026-12-09T10:41:02.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T11:41:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130613688227058149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2038683948985810944",
+          "start": 3,
+          "username": "ln6943369764820"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130613688227058149",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130269886169690489",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ln6943369764820: 你以为你已经好了，终于可以正常生活，直到某天你体会到强烈的濒死感，手抖得根本拿不起东西，眼前发黑直接晕倒在地上，周围的人以为你低血糖急忙翻出一颗糖喂你吃，但只有你自己知道，这和低血糖感觉不一样，那是你第一次惊恐发作"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2130613688227058149",
+        "created_at": "2026-12-09T10:41:02.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130613688227058149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2038683948985810944",
+              "start": 3,
+              "username": "ln6943369764820"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130613688227058149",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130269886169690489",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ln6943369764820: 你以为你已经好了，终于可以正常生活，直到某天你体会到强烈的濒死感，手抖得根本拿不起东西，眼前发黑直接晕倒在地上，周围的人以为你低血糖急忙翻出一颗糖喂你吃，但只有你自己知道，这和低血糖感觉不一样，那是你第一次惊恐发作"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038683948985810944",
+        "conversation_id": "2130269886169690489",
+        "created_at": "2026-12-08T11:54:54.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:54:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130269886169690489"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130269886169690489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 13560,
+          "like_count": 673,
+          "quote_count": 10,
+          "reply_count": 1,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "你以为你已经好了，终于可以正常生活，直到某天你体会到强烈的濒死感，手抖得根本拿不起东西，眼前发黑直接晕倒在地上，周围的人以为你低血糖急忙翻出一颗糖喂你吃，但只有你自己知道，这和低血糖感觉不一样，那是你第一次惊恐发作"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2130613688227058149",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 149,
+          "like_count": 41258,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3901
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-30T18:25:37.000Z",
+        "description": "＝小泛/小渊❤️社畜。推止于推。可爱女孩子找我私信互fo呀，男生查成分回fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omajubuxo01/gas",
+                "end": 23,
+                "expanded_url": "https://ngl.link/omajubuxo01/gas",
+                "start": 0,
+                "url": "https://t.co/gbKoQ6j4eu"
+              }
+            ]
+          }
+        },
+        "id": "2038683948985810944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130578670448505148",
+        "name": "泛滥",
+        "pinned_tweet_id": "2120130944678138031",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038683948985810944/1774930465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102752071468679168/QVnAwMDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 53,
+          "like_count": 3013,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1114
+        },
+        "url": "https://t.co/gbKoQ6j4eu",
+        "username": "ln6943369764820",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2131167658284564625",
+    "created_at": "2026-12-10T23:22:19.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T00:22:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131167658284564625"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2102251472620777472",
+          "start": 3,
+          "username": "eme_8i8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131167658284564625",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 84
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130948682019475921",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eme_8i8: 生きる意味も価値も資格もないんだけど、\nなんで自殺ってダメなんですか❓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2131167658284564625",
+        "created_at": "2026-12-10T23:22:19.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T00:22:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131167658284564625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2102251472620777472",
+              "start": 3,
+              "username": "eme_8i8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131167658284564625",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 84
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130948682019475921",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eme_8i8: 生きる意味も価値も資格もないんだけど、\nなんで自殺ってダメなんですか❓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102251472620777472",
+        "conversation_id": "2130948682019475921",
+        "created_at": "2026-12-10T08:52:11.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T09:52:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130948682019475921"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130948682019475921",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 15919,
+          "like_count": 642,
+          "quote_count": 5,
+          "reply_count": 46,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "生きる意味も価値も資格もないんだけど、\nなんで自殺ってダメなんですか❓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2131167658284564625",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 148,
+          "like_count": 41234,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3911
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T04:42:05.000Z",
+        "description": "09♀︎東京𓆩❤︎𓆪無言フォロー失礼いたします\n🗝…@8i8_eme\n📚…@study_8i8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "8i8_eme"
+              },
+              {
+                "end": 47,
+                "start": 37,
+                "username": "study_8i8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/zjyyhuq6l9wrsi…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/zjyyhuq6l9wrsii?t=D56L9K&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/Wh5cTnqnxT"
+              }
+            ]
+          }
+        },
+        "id": "2102251472620777472",
+        "is_identity_verified": false,
+        "location": "現在",
+        "most_recent_tweet_id": "2131010069945082225",
+        "name": "えめ ♱",
+        "pinned_tweet_id": "2124333706936766625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102251472620777472/1795270483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124144433323208704/-VzIGNyS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 557,
+          "following_count": 298,
+          "like_count": 7101,
+          "listed_count": 3,
+          "media_count": 4,
+          "tweet_count": 610
+        },
+        "url": "https://t.co/Wh5cTnqnxT",
+        "username": "eme_8i8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

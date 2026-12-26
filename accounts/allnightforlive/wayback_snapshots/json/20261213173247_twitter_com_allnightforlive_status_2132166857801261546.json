@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2132166857801261546",
+    "created_at": "2026-12-13T17:32:47.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T18:32:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132166857801261546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2019363421955977224",
+          "start": 3,
+          "username": "imaginationKami"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132166857801261546",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2889
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131601642432950526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imaginationKami: ホクロの位置は前世鉛玉で撃ち抜かれた場所"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2132166857801261546",
+        "created_at": "2026-12-13T17:32:47.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:32:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132166857801261546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2019363421955977224",
+              "start": 3,
+              "username": "imaginationKami"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132166857801261546",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2889
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131601642432950526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imaginationKami: ホクロの位置は前世鉛玉で撃ち抜かれた場所"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019363421955977224",
+        "conversation_id": "2131601642432950526",
+        "created_at": "2026-12-12T04:06:49.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T05:06:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131601642432950526"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131601642432950526",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2006,
+          "impression_count": 1888712,
+          "like_count": 49162,
+          "quote_count": 2374,
+          "reply_count": 344,
+          "retweet_count": 2889
+        },
+        "reply_settings": "everyone",
+        "text": "ホクロの位置は前世鉛玉で撃ち抜かれた場所"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2132166857801261546",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 147,
+          "like_count": 41391,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3924
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-05T10:52:30.000Z",
+        "description": "コンセルジュ屋さん\n@oishii_makaron",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 10,
+                "username": "oishii_makaron"
+              }
+            ]
+          }
+        },
+        "id": "2019363421955977224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132049865094115825",
+        "name": "ぶらっと",
+        "pinned_tweet_id": "2056954237956092345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019363421955977224/1789567472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106621756782051329/aNMKg0U3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 967,
+          "following_count": 969,
+          "like_count": 11790,
+          "listed_count": 6,
+          "media_count": 151,
+          "tweet_count": 1237
+        },
+        "url": "",
+        "username": "imaginationKami",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

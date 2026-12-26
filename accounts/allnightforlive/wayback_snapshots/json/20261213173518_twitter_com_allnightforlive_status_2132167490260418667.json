@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1511572100225462281",
+    "conversation_id": "2132167490260418667",
+    "created_at": "2026-12-13T17:35:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T18:35:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132167490260418667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1422622562178187269",
+          "start": 3,
+          "username": "sacrivex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132167490260418667",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1022
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131835272903938081",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sacrivex: you're hardly going to fault me for finding eroticism in death when the french have been calling orgasm 'la petite mort' ('th…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511572100225462281",
+        "conversation_id": "2132167490260418667",
+        "created_at": "2026-12-13T17:35:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:35:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132167490260418667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1422622562178187269",
+              "start": 3,
+              "username": "sacrivex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132167490260418667",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1022
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131835272903938081",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sacrivex: you're hardly going to fault me for finding eroticism in death when the french have been calling orgasm 'la petite mort' ('th…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1422622562178187269",
+        "conversation_id": "2131835272903938081",
+        "created_at": "2026-12-12T19:35:11.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T20:35:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131835272903938081"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131835272903938081",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1412,
+          "impression_count": 94469,
+          "like_count": 8185,
+          "quote_count": 55,
+          "reply_count": 16,
+          "retweet_count": 1022
+        },
+        "reply_settings": "everyone",
+        "text": "you're hardly going to fault me for finding eroticism in death when the french have been calling orgasm 'la petite mort' ('the little death') since the 16th century, alluding to the loss of consciousness, physical surrender and unraveling of the self that accompany sexual climax."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:11:05.000Z",
+        "description": "_未確診的性成癮患者自述 *墮落的自救者**_關鍵字-妄想.矛盾.自卑.淚失禁.假性遲鈍.怠惰.容易滿足*片刻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/ngiyakutsandza…",
+                "end": 23,
+                "expanded_url": "https://x.com/ngiyakutsandza?s=11",
+                "start": 0,
+                "url": "https://t.co/KihyWwPkhI"
+              }
+            ]
+          }
+        },
+        "id": "1511572100225462281",
+        "is_identity_verified": false,
+        "location": "天台",
+        "most_recent_tweet_id": "2132167490260418667",
+        "name": "氫氣球",
+        "pinned_tweet_id": "2046623299292336442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511572100225462281/1730979710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1800066723707863040/9h-AfIIc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 147,
+          "like_count": 41401,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3925
+        },
+        "url": "https://t.co/KihyWwPkhI",
+        "username": "allnightforlive",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-03T18:17:15.000Z",
+        "description": "devotee of gothic horror.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sacrivex.straw.page",
+                "end": 23,
+                "expanded_url": "https://sacrivex.straw.page/",
+                "start": 0,
+                "url": "https://t.co/GbzJMcgAVA"
+              }
+            ]
+          }
+        },
+        "id": "1422622562178187269",
+        "is_identity_verified": false,
+        "location": "they/them, 28.",
+        "most_recent_tweet_id": "2132051832239214695",
+        "name": "vince 𒉭",
+        "pinned_tweet_id": "2021874505174417879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1422622562178187269/1768696604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127764188873285632/QeFvjXN2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6273,
+          "following_count": 255,
+          "like_count": 64272,
+          "listed_count": 23,
+          "media_count": 5622,
+          "tweet_count": 39101
+        },
+        "url": "https://t.co/GbzJMcgAVA",
+        "username": "sacrivex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
